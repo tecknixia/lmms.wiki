@@ -1,0 +1,5 @@
+I will attempt to record how the code works as I learn how it functions.
+
+# Automation Editor
+
+* [Cancel drag after drawing line](https://github.com/tecknixia/lmms/wiki/Automation-Editor---Cancel-Drag-When-Drawing-Line)
