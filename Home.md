@@ -4,5 +4,5 @@ I will attempt to record how the code works as I learn how it functions.
 
 # Automation Editor
 
-* [Cancel drag with right click](https://github.com/tecknixia/lmms/)
+* [Cancel drag with right click](https://github.com/tecknixia/lmms/wiki/Automation-Editor---Cancel-Drag-With-Right-Click)
 * [Cancel drag after drawing line](https://github.com/tecknixia/lmms/wiki/Automation-Editor---Cancel-Drag-When-Drawing-Line)
