@@ -1,18 +1,18 @@
 Cancels drag with right click
 
 **AutomationEditor.h**
-* float m_dragStartLevel;
-* tick_t m_dragStartTick;
-* bool m_mouseDownLeft
+* float `m_dragStartLevel`
+* tick_t `m_dragStartTick`
+* bool `m_mouseDownLeft`
 
 **AutomationEditor.cpp**
-* m_dragStartLevel(0)
-* m_dragStartTick(0)
-* m_mouseDownLeft(false)
+* `m_dragStartLevel(0)`
+* `m_dragStartTick(0)`
+* `m_mouseDownLeft(false)`
 
 **AutomationEditor::mousePressEvent**
 ```
-if( mouseEvent->button() == Qt::LeftButton )
+if (mouseEvent->button() == Qt::LeftButton)
 {
 	m_mouseDownLeft = true;
 }
@@ -23,6 +23,7 @@ if (mouseEvent->button() == Qt::LeftButton && m_editMode == DRAW)
 	m_dragStartLevel = level;
 	m_dragStartTick = pos_ticks;
 ```
+
 When right mouse button is clicked in draw mode, and left button is being held:
 
 ```
@@ -31,6 +32,7 @@ m_pattern->applyDragValue();
 ```
 
 **AutomationEditor::mouseRelaseEvent**
+
 ```
 if( mouseEvent->button() == Qt::LeftButton )
 {
@@ -38,6 +40,7 @@ if( mouseEvent->button() == Qt::LeftButton )
 	mustRepaint = true;
 }
 ```
+
 **AutomationEditor::paintEvent**
 
 ```
