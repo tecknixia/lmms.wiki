@@ -1,9 +1,9 @@
 Cancels drag with right click
 
 **AutomationEditor.h**
-* float `m_dragStartLevel`
-* tick_t `m_dragStartTick`
-* bool `m_mouseDownLeft`
+* `float m_dragStartLevel`
+* `tick_t m_dragStartTick`
+* `bool m_mouseDownLeft`
 
 **AutomationEditor.cpp**
 * `m_dragStartLevel(0)`
