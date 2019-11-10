@@ -11,12 +11,11 @@ MidiTime AutomationPattern::setDragValue(
 	const bool controlKey)
 {
 ```
-* // function is supplied with the dragged point's coordinates
-* // and uses these variables at the end
-
-* // first time it runs, m_dragging is false
-* // it gets set to true
-* // as it's dragging, it skips this part
+* function is supplied with the dragged point's coordinates
+* and uses these variables at the end
+* first time it runs, m_dragging is false
+* it gets set to true
+* as it's dragging, it skips this part
 
 ```
 if( m_dragging == false )
@@ -35,13 +34,13 @@ if( m_dragging == false )
 }
 ```
 
-* //Restore to the state before it the point were being dragged
-* // ? Do you mean, restore the points except for the one being dragged?
-* // this even happens on the first run
+* Restore to the state before it the point were being dragged
+* ? Do you mean, restore the points except for the one being dragged?
+* this even happens on the first run
 
 `m_timeMap = m_oldTimeMap;`
 
-* // I don't know what this does... connect the lines between the points?
+* I don't know what this does... connect the lines between the points?
 
 ```
 for(timeMap::const_iterator it = m_timeMap.begin(); it != m_timeMap.end(); ++it)
@@ -50,10 +49,10 @@ for(timeMap::const_iterator it = m_timeMap.begin(); it != m_timeMap.end(); ++it)
 }
 ```
 
-* // finally we return the point being dragged
-* // so as long as "m_dragging" is true
-* // this function is resetting the map of points when the dragging started
-* // and returning the position of the point being dragged
+* finally we return the point being dragged
+* so as long as "m_dragging" is true
+* this function is resetting the map of points when the dragging started
+* and returning the position of the point being dragged
 
 ```
 return this->putValue( time, value, quantPos, controlKey );
