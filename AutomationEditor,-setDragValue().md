@@ -1,7 +1,7 @@
-`MidiTime & time` - x time postion
-`const float value` - y position
-`cons bool quantPos` - quantize? or no? typically `true`
-`const bool controlKey` - control key is pressed?  I guess?
+* `MidiTime & time` - x time postion
+* `const float value` - y position
+* `cons bool quantPos` - quantize? or no? typically `true`
+* `const bool controlKey` - control key is pressed?  I guess?
 
 ```
 MidiTime AutomationPattern::setDragValue(const MidiTime & time,	const float value, const bool quantPos, const bool controlKey)
