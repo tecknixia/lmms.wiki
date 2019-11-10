@@ -1,6 +1,6 @@
 # Cancel drag with right click
 
-**Reason for feature**
+**Reason for Feature**
 
 An issue was submitted, showing that you could drag a point, and while still holding that point, delete other points with the right mouse button, but when you let go of the dragged point and clicked again, the other points would reappear.  Here's the original comment.
 
