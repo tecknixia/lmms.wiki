@@ -99,4 +99,6 @@ So, when we cancel a drag...
 		}
 	}
 
+Back to [Dragging Automation Points](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Dragging-Automation-Points)
+
 Back to [Automation Editor](https://github.com/tecknixia/lmms/wiki)
