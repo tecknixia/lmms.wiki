@@ -2,6 +2,8 @@
 
 **Reason for feature**
 
+An issue was submitted, showing that you could drag a point, and while still holding that point, delete other points with the right mouse button, but when you let go of the dragged point and clicked again, the other points would reappear.  Here's the original comment.
+
 > Note that it's an unusual situation for ordinary users.
 > Steps to reproduce:
 
@@ -14,9 +16,9 @@
 > I think related UI part is also problematic. Once I press the right mouse button, the dragging stops. However, AutomationPattern::applyDragValue is not called in that case. It will lead to restoring deleted points from m_oldTimeMap.
 >- PhysSong (https://github.com/LMMS/lmms/issues/4671)
 
-Strange behavior occurs when using right mouse button.  Points reappear after being deleted, this prevents the user from being able to do that by changing the function of the right mouse button during a drag.
+A decision was made to fix the strange behavior by cancelling the drag with a right mouse click instead of being able to delete other points.
 
-**Feature Description**
+**Feature Function Description**
 
 This feature uses two variables to record the location of the point at the start of the drag
 
