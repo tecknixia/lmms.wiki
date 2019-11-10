@@ -19,6 +19,7 @@ I will attempt to record how the code works as I learn how it functions.
 
 **Select Mode**
 
+* Select, copy, and paste in automation track issue #5157
 * [Select, Copy, Paste Tecknixia GitHub Branch](https://github.com/tecknixia/lmms/tree/autoSelectCopyPaste)
 
 **Move Mode**
