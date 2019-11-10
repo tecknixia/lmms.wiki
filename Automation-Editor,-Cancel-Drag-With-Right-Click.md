@@ -1,9 +1,36 @@
 # Cancel drag with right click
 
+**Reason for feature**
+
+> Note that it's an unusual situation for ordinary users.
+> Steps to reproduce:
+
+> - Click an automation point and start moving it
+> - While holding the left mouse button, press the right mouse button on existing points to remove them
+> - Release the mouse button and add a new automation point
+> - Deleted points will re-appear
+
+> I believe m_oldTimeMap still contains deleted points, and those points are restored on the second AutomationPattern::setDragValue call.
+> I think related UI part is also problematic. Once I press the right mouse button, the dragging stops. However, AutomationPattern::applyDragValue is not called in that case. It will lead to restoring deleted points from m_oldTimeMap.
+>- PhysSong (https://github.com/LMMS/lmms/issues/4671)
+
+Strange behavior occurs when using right mouse button.  Points reappear after being deleted, this prevents the user from being able to do that by changing the function of the right mouse button during a drag.
+
+**Feature Description**
+
 This feature uses two variables to record the location of the point at the start of the drag
 
-    float m_dragStartLevel
-    tick_t m_dragStartTick
+**AutomationEditor.h**
+
+* `float m_dragStartLevel`
+* `tick_t m_dragStartTick`
+
+**AutomationEditor.cpp**
+
+* `m_dragStartLevel(0)`
+* `m_dragStartTick(0)`
+
+**AutomationEditor::mousePressEvent**
 
 They are assigned the point location in mousePressEvent
 
@@ -23,6 +50,8 @@ When right mouse button is clicked, and m_action is MOVE_VALUE, the stored point
 		m_pattern->applyDragValue();
 	}
 
+**AutomationEditor::mouseMoveEvent**
+
 Now the cursor is over another point, and m_action is still MOVE_VALUE, and both mouse buttons are down, this condition allows dragging in mouseMoveEvent, so we want to prevent dragging in this case
 
 	if (mouseEvent->buttons() & Qt::LeftButton
@@ -41,6 +70,8 @@ Now that we've prevented dragging, while both buttons are down, also in mouseMov
 		|| (mouseEvent->buttons() & Qt::LeftButton
 		&& m_editMode == ERASE))
 	{
+
+**AutomationEditor::paintEvent**
 
 Finally, in paintEvent, where the cursor is changed, we're not erasing, so we want to switch back to the draw tool when the drag is cancelled. That means the erase tool normally shows when the right mouse button is down, but we make an exception for when m_action is MOVE_VALUE, which is true until either button is released.
 
@@ -65,36 +96,5 @@ So, when we cancel a drag...
 			cursor = s_toolMove;
 		}
 	}
-
-
-**AutomationEditor.h**
-* `float m_dragStartLevel`
-* `tick_t m_dragStartTick`
-
-**AutomationEditor.cpp**
-* `m_dragStartLevel(0)`
-* `m_dragStartTick(0)`
-
-**AutomationEditor::mousePressEvent**
-
-
-**AutomationEditor::mouseRelaseEvent**
-
-
-**AutomationEditor::paintEvent**
-
-Strange behavior occurs when using right mouse button.  Points reappear after being deleted, this prevents the user from being able to do that by changing the function of the right mouse button during a drag.
-
-> Note that it's an unusual situation for ordinary users.
-> Steps to reproduce:
-
-> - Click an automation point and start moving it
-> - While holding the left mouse button, press the right mouse button on existing points to remove them
-> - Release the mouse button and add a new automation point
-> - Deleted points will re-appear
-
-> I believe m_oldTimeMap still contains deleted points, and those points are restored on the second AutomationPattern::setDragValue call.
-> I think related UI part is also problematic. Once I press the right mouse button, the dragging stops. However, AutomationPattern::applyDragValue is not called in that case. It will lead to restoring deleted points from m_oldTimeMap.
->- PhysSong (https://github.com/LMMS/lmms/issues/4671)
 
 Back to [Automation Editor](https://github.com/tecknixia/lmms/wiki)
