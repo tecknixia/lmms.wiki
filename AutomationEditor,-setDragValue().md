@@ -58,3 +58,5 @@ MidiTime AutomationPattern::setDragValue(const MidiTime & time,	const float valu
 
 }
 ```
+
+Back to [Automation Editor](https://github.com/tecknixia/lmms/wiki)
