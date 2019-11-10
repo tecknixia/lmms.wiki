@@ -7,6 +7,6 @@ What is `Engine::getSong()->getPlayPos` ?
 
 `m_timeLine->updatePosition();` ?
 
-PianoRoll 4204 autoScroll()
-PianoRoll 4223 updatePosition()
-PianoRoll 4237 updatePositionAccompany()
+* PianoRoll 4204 autoScroll()
+* PianoRoll 4223 updatePosition()
+* PianoRoll 4237 updatePositionAccompany()
