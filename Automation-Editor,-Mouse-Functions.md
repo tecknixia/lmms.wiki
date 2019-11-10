@@ -8,6 +8,8 @@
 
 **mouseDoubleClickEvent**
 
+**Dragging automation points**
+
 After m_dragging has been set to true, while dragging...
 
     m_oldTimeMap has a record of the points not being dragged from start of drag
