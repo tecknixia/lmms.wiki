@@ -70,56 +70,18 @@ So, when we cancel a drag...
 **AutomationEditor.h**
 * `float m_dragStartLevel`
 * `tick_t m_dragStartTick`
-* `bool m_mouseDownLeft`
 
 **AutomationEditor.cpp**
 * `m_dragStartLevel(0)`
 * `m_dragStartTick(0)`
-* `m_mouseDownLeft(false)`
 
 **AutomationEditor::mousePressEvent**
-```
-if (mouseEvent->button() == Qt::LeftButton)
-{
-	m_mouseDownLeft = true;
-}
 
-if (mouseEvent->button() == Qt::LeftButton && m_editMode == DRAW)
-{
-	m_pattern->addJournalCheckPoint();
-	m_dragStartLevel = level;
-	m_dragStartTick = pos_ticks;
-```
-
-When right mouse button is clicked in draw mode, and left button is being held:
-
-```
-m_pattern->setDragValue(MidiTime(m_dragStartTick), m_dragStartLevel, true, false);
-m_pattern->applyDragValue();
-```
 
 **AutomationEditor::mouseRelaseEvent**
 
-```
-if( mouseEvent->button() == Qt::LeftButton )
-{
-	m_mouseDownLeft = false;
-	mustRepaint = true;
-}
-```
 
 **AutomationEditor::paintEvent**
-
-```
-switch( m_editMode )
-{
-	case DRAW:
-		if( m_mouseDownRight )
-		if (m_mouseDownRight && !m_mouseDownLeft)
-		{
-			cursor = s_toolErase;
-		}
-```
 
 Strange behavior occurs when using right mouse button.  Points reappear after being deleted, this prevents the user from being able to do that by changing the function of the right mouse button during a drag.
 
