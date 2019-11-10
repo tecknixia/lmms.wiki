@@ -14,6 +14,7 @@ I will attempt to record how the code works as I learn how it functions.
 
 * [Cancel drag with right click](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Cancel-Drag-With-Right-Click)
 * [Drawing Lines](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Drawing-Lines)
+
 **Erase Mode**
 
 **Select Mode**
