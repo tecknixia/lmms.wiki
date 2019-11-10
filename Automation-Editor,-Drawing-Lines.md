@@ -1,3 +1,6 @@
+* [Cancel drag after drawing line](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Cancel-Drag-When-Drawing-Line)
+
+
 # Cancel drag after drawing line
 
 This feature uses two variables to record the location of the point at the start of the drag
