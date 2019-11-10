@@ -12,7 +12,7 @@ I will attempt to record how the code works as I learn how it functions.
 
 **Draw Mode**
 
-* [Cancel drag with right click](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Cancel-Drag-With-Right-Click)
+* [Dragging Automation Points](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Dragging-Automation-Points)
 * [Drawing Lines](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Drawing-Lines)
 
 **Erase Mode**
