@@ -12,3 +12,5 @@ After a line is drawn, when the user still has their finger on the left mouse bu
 It replaces a boolean check, for the state of the mouse (`mouseEvent->buttons() & Qt::LeftButton`) in a conditional statement, with a boolean variable that works very much the same way, except it allows the variable to be set independently without regard to the actual state of the mouse.
 
 The problem with the mouse grabbing the last point after drawing a line is due to a condition in `mouseMoveEvent` when the left mouse button is down. I want it to function normally, except only after `drawLine` in `mousePressEvent` is called. This prevents that condition from being true, even though the mouse button is down (so the point is not being dragged when moving the mouse). Once the left mouse button is released, operation returns to normal.
+
+Back to [Automation Editor](https://github.com/tecknixia/lmms/wiki)
