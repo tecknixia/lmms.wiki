@@ -1,3 +1,5 @@
+# Cancel drag after drawing line
+
 This feature uses two variables to record the location of the point at the start of the drag
 
     float m_dragStartLevel
