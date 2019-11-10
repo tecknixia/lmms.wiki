@@ -88,13 +88,13 @@ Strange behavior occurs when using right mouse button.  Points reappear after be
 > Note that it's an unusual situation for ordinary users.
 > Steps to reproduce:
 
->     Click an automation point and start moving it
->     While holding the left mouse button, press the right mouse button on existing points to remove them
->     Release the mouse button and add a new automation point
->     Deleted points will re-appear
+> - Click an automation point and start moving it
+> - While holding the left mouse button, press the right mouse button on existing points to remove them
+> - Release the mouse button and add a new automation point
+> - Deleted points will re-appear
 
 > I believe m_oldTimeMap still contains deleted points, and those points are restored on the second AutomationPattern::setDragValue call.
 > I think related UI part is also problematic. Once I press the right mouse button, the dragging stops. However, AutomationPattern::applyDragValue is not called in that case. It will lead to restoring deleted points from m_oldTimeMap.
-- PhysSong (https://github.com/LMMS/lmms/issues/4671)
+>- PhysSong (https://github.com/LMMS/lmms/issues/4671)
 
 Back to [Automation Editor](https://github.com/tecknixia/lmms/wiki)
