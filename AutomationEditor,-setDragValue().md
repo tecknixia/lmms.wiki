@@ -4,7 +4,11 @@
 * `const bool controlKey` - control key is pressed?  I guess?
 
 ```
-MidiTime AutomationPattern::setDragValue(const MidiTime & time,	const float value, const bool quantPos, const bool controlKey)
+MidiTime AutomationPattern::setDragValue(
+	const MidiTime & time,
+	const float value,
+	const bool quantPos,
+	const bool controlKey)
 {
 ```
 	// function is supplied with the dragged point's coordinates
