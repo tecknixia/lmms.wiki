@@ -2,6 +2,7 @@
 
 * [Toolbar](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Toolbar)
 * Mouse Icons
+* [Mouse Functions](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Mouse-Functions)
 
 **Automation Pattern**
 
