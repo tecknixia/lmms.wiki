@@ -149,3 +149,7 @@ m_dragging set to false
 m_action is set back to NONE
 
 Seems that the whole time the left mouse button is being held, and the right mouse button is repeatedly clicked, neither applyDragValue nor setDragValue gets called until the left mouse button is released and pressed again.
+
+Back to [Automation Editor](https://github.com/tecknixia/lmms/wiki/Automation-Editor)
+
+Back to [Home](https://github.com/tecknixia/lmms/wiki)
