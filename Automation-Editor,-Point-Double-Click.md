@@ -1,0 +1,1 @@
+Automation Editor, Point Double Click
