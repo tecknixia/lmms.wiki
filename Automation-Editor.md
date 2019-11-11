@@ -9,10 +9,10 @@
 
 **Draw Mode**
 
-* [Dragging Automation Points](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Dragging-Automation-Points)
-* [Drawing Lines](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Drawing-Lines)
+* [Move point by Dragging](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Dragging-Automation-Points)
 * [Move point with wheel scroll](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Point-Wheel-Scroll)
 * [Move point with double click](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Point-Double-Click)
+* [Drawing Lines](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Drawing-Lines)
 
 **Erase Mode**
 
