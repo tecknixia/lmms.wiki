@@ -95,4 +95,4 @@ QPoint mousePosition = mapFromGlobal( QCursor::pos() );
 
 **Paste Button**
 
-Back to [Automation Editor](https://github.com/tecknixia/lmms/wiki)
+Back to [Automation Editor](https://github.com/tecknixia/lmms/wiki/Automation-Editor)
