@@ -1,4 +1,4 @@
-# Cancel drag with right click
+# Cancel Drag With Right Click
 
 **Reason for Feature**
 
