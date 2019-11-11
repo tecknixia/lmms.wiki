@@ -21,3 +21,5 @@
 **Move Mode**
 
 * [Mouse Functions](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Mouse-Functions)
+
+Back to [Home](https://github.com/tecknixia/lmms/wiki)
