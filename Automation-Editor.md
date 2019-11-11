@@ -1,7 +1,3 @@
-# Documentation for LMMS
-
-I will attempt to record how the code works as I learn how it functions.
-
 # Automation Editor
 
 * [Toolbar](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Toolbar)
