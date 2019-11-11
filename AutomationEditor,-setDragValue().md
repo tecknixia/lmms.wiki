@@ -60,4 +60,22 @@ return this->putValue( time, value, quantPos, controlKey );
 }
 ```
 
+I think I know what needs to be done now.
+
+    mouseMoveEvent (src/gui/editors/AutomationEditor.cpp)
+    setDragValue (src/core/AutomationPattern.cpp)
+
+The main problem is.. each time setDragValue is run:
+
+    it's only being passed the coordinates of one point
+    it deletes the point at that time position
+    takes "a picture" of the other points on the map
+    sets m_dragging to true, which allows skipping of the above
+    applies the picture of the points not being dragged (each time it runs) back onto the map
+    then each time returns this->putValue(time, value, quantPos, controlKey)
+
+For the basic idea of how to do this, it seems like the main thing that needs to be done is to take note of all the positions of the multiple points being moved, then delete those values from the map, and then copy the map of the others, so that you have a copy to place back onto the map each time a move is made.
+
+I haven't yet looked at putValue in detail, might have to look at how to manage multiple points there too, but I figured it would be worth sharing this info.
+
 Back to [Automation Editor](https://github.com/tecknixia/lmms/wiki)
