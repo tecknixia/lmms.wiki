@@ -1,11 +1,16 @@
-**mousePressEvent**
+**Buttons**
 
 * RMB = right mouse button
 * LMB = left mouse button
+
+**Modes**
+
 * Edit Modes (m_editMode):
     * DRAW, ERASE, SELECT, MOVE
 * Actions (m_action):
     * MOVE_VALUE, MOVE_SELECTION
+
+**mousePressEvent**
 
 - RMB pressed && DRAW
 ```
