@@ -2,26 +2,13 @@
 
 I will attempt to record how the code works as I learn how it functions.
 
-# Automation Editor
+# Core
 
-* [Toolbar](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Toolbar)
+# Editors
 
-**Automation Pattern**
-* [Time Map](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Time-Map)
-* [setDragValue()](https://github.com/tecknixia/lmms/wiki/AutomationEditor,-setDragValue())
+* [Automation Editor](https://github.com/tecknixia/lmms/wiki/Automation-Editor)
+* [Song Editor](https://broken_link)
+* [Piano Roll](https://broken_link)
+* [Beat and Bassline Editor](https://broken_link)
 
-**Draw Mode**
-
-* [Dragging Automation Points](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Dragging-Automation-Points)
-* [Drawing Lines](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Drawing-Lines)
-
-**Erase Mode**
-
-**Select Mode**
-
-* [Select, copy, and paste in automation track issue #5157](https://github.com/LMMS/lmms/issues/5157)
-* [autoSelectCopyPaste](https://github.com/tecknixia/lmms/tree/autoSelectCopyPaste) branch
-
-**Move Mode**
-
-* [Mouse Functions](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Mouse-Functions)
+# Other Stuff
