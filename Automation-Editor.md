@@ -10,7 +10,7 @@
 **Mouse Functions**
 
 * Move point with double click
-* Move point with wheel scroll
+* [Move point with wheel scroll](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Point-Wheel-Scroll)
 
 **Draw Mode**
 
