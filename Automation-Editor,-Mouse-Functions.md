@@ -52,4 +52,4 @@
 
 **mouseDoubleClickEvent**
 
-Back to [Automation Editor](https://github.com/tecknixia/lmms/wiki)
+Back to [Home](https://github.com/tecknixia/lmms/wiki)
