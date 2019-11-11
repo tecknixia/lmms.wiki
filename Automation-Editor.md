@@ -3,8 +3,14 @@
 * [Toolbar](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Toolbar)
 
 **Automation Pattern**
+
 * [Time Map](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Time-Map)
 * [setDragValue()](https://github.com/tecknixia/lmms/wiki/AutomationEditor,-setDragValue())
+
+**Mouse Functions**
+
+* Move point with double click
+* Move point with wheel scroll
 
 **Draw Mode**
 
@@ -61,7 +67,5 @@ Also, I believe I have figured out how the move works:
     m_selValuesForMove is set to the new array
     m_moveStartTick is set to the new mouse tick
     m_moveStartLevel is set to the new mouse level
-
-* [Mouse Functions](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Mouse-Functions)
 
 Back to [Home](https://github.com/tecknixia/lmms/wiki)
