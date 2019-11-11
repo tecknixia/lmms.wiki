@@ -1,5 +1,84 @@
 # Toolbar
 
+```
+DropToolBar *editActionsToolBar = addDropToolBarToTop(tr("Edit actions"));
+	ActionGroup* editModeGroup = new ActionGroup(this);
+
+	QAction* drawAction = editModeGroup->addAction(embed::getIconPixmap("edit_draw"),
+		tr("Draw mode (Shift+D)"));
+	QAction* eraseAction = editModeGroup->addAction(embed::getIconPixmap("edit_erase"),
+		tr("Erase mode (Shift+E)"));
+
+	// these next two lines are in a different format, so I changed them to match the others
+	QAction* selectAction = editModeGroup->addAction(embed::getIconPixmap("edit_select"),
+		tr("Select: Disabled"));
+	QAction* moveAction = editModeGroup->addAction(embed::getIconPixmap("edit_move"),
+		tr("Move: Disabled"));
+```
+
+```
+connect(editModeGroup, SIGNAL(triggered(int)), m_editor, SLOT(setEditMode(int)));
+	-> QAction
+		-> AutomationEditor::setEditMode(int mode)
+			-> setEditMode((AutomationEditor::EditModes) mode);
+				-> AutomationEditor::EditModes
+
+				- (enum) DRAW, ERASE, SELECT, MOVE (in header file)
+				- the order of EditModes in header file
+				 determines which action is triggered
+				- if you put 'erase' in front of 'draw',
+				the draw button will erase, and erase button will draw
+
+					-> m_editMode
+
+		// there's two of them?
+		-> AutomationEditor::setEditMode(AutomationEditor::EditModes mode)
+			-> m_editMode = mode;
+			-> AutomationEditor::removeSelection
+			-> AutomationEditor::getSelectedValues
+```
+
+The way the code works is confusing to me, but essentially it seems to me that it just takes the signal of the buttons on the toolbar and puts m_editMode into the associated mode.
+
+```
+	editActionsToolBar->addAction(drawAction);
+	editActionsToolBar->addAction(eraseAction);
+	editActionsToolBar->addAction(selectAction);
+	editActionsToolBar->addAction(moveAction);
+```
+
+The order of these (above) determines the order of the buttons on the toolbar.
+The order does not affect the functionality
+
+```
+switch( m_editMode )
+{
+	case DRAW:
+		if( m_mouseDownRight )
+		{
+			cursor = s_toolErase;
+		}
+		else if( m_action == MOVE_VALUE )
+		{
+			cursor = s_toolMove;
+		}
+		else
+		{
+			cursor = s_toolDraw;
+		}
+
+		break;
+	case ERASE: cursor = s_toolErase; break;
+	case SELECT: cursor = s_toolSelect; break;
+	case MOVE: cursor = s_toolMove; break;
+}
+QPoint mousePosition = mapFromGlobal( QCursor::pos() );
+	if( cursor != NULL && mousePosition.y() > TOP_MARGIN + SCROLLBAR_SIZE)
+	{
+		p.drawPixmap( mousePosition + QPoint( 8, 8 ), *cursor );
+	}
+```
+
 **Draw Button**
 
 **Erase Button**
