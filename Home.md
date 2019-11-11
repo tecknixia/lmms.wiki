@@ -4,7 +4,7 @@ I will attempt to record how the code works as I learn how it functions.
 
 # Automation Editor
 
-* [Mouse Functions](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Mouse-Functions)
+* [Toolbar](https://github.com/tecknixia/lmms/wiki/Home)
 
 **Automation Pattern**
 * [Time Map](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Time-Map)
@@ -24,3 +24,4 @@ I will attempt to record how the code works as I learn how it functions.
 
 **Move Mode**
 
+* [Mouse Functions](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Mouse-Functions)
