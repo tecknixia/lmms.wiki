@@ -6,7 +6,6 @@
 **Automation Pattern**
 
 * [Time Map](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Time-Map)
-* [setDragValue()](https://github.com/tecknixia/lmms/wiki/AutomationEditor,-setDragValue())
 
 **Draw Mode**
 
