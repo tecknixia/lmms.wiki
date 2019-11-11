@@ -7,15 +7,12 @@
 * [Time Map](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Time-Map)
 * [setDragValue()](https://github.com/tecknixia/lmms/wiki/AutomationEditor,-setDragValue())
 
-**Mouse Functions**
-
-* Move point with double click
-* [Move point with wheel scroll](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Point-Wheel-Scroll)
-
 **Draw Mode**
 
 * [Dragging Automation Points](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Dragging-Automation-Points)
 * [Drawing Lines](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Drawing-Lines)
+* [Move point with wheel scroll](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Point-Wheel-Scroll)
+* [Move point with double click](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Point-Double-Click)
 
 **Erase Mode**
 
