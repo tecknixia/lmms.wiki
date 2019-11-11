@@ -1,4 +1,4 @@
-# Documentation for tecknixia/lmms
+# Documentation for LMMS
 
 I will attempt to record how the code works as I learn how it functions.
 
