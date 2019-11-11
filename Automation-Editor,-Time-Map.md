@@ -2,4 +2,4 @@ Within the mouse functions, a `while` or `for` loop checks if the mouse cursor i
 
 More details later...
 
-Back to [Automation Editor](https://github.com/tecknixia/lmms/wiki)
+Back to [Automation Editor](https://github.com/tecknixia/lmms/wiki/Automation-Editor)
