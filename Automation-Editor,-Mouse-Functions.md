@@ -3,6 +3,7 @@
 * RMB = right mouse button
 * LMB = left mouse button
 
+
 * Edit Modes (m_editMode):
     * DRAW, ERASE, SELECT, MOVE
 * Actions (m_action):
