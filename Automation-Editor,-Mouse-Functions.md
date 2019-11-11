@@ -1,11 +1,16 @@
 **mousePressEvent**
 
-- right mouse button pressed and edit mode is DRAW
+* RMB = right mouse button
+* LMB = left mouse button
+* Edit Modes (m_editMode): DRAW, ERASE, SELECT, MOVE
+* Actions (m_action): MOVE_VALUE, MOVE_SELECTION
+
+- RMB pressed && DRAW
 ```
     m_pattern->removeValue(it.key())
     m_action = NONE
 ```
-- left mouse button pressed
+- LMB pressed
 ```
     m_pattern->addJournalCheckPoint()
     m_action = MOVE_VALUE
@@ -13,12 +18,12 @@
 
 **mouseReleaseEvent**
 
-- right button released
+- RMB released
 ```
     m_action = NONE
     applyDragValue not called
 ```
-- left mouse button released
+- LMB released
 ```
     m_action is still NONE
     m_action = MOVE_VALUE
@@ -28,7 +33,7 @@
 
 **mouseMoveEvent**
 
-- left mouse button down and DRAW
+- LMB down && DRAW
 ```
     no unique commands for that condition
     m_action = NONE
