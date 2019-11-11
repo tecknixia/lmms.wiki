@@ -78,4 +78,4 @@ For the basic idea of how to do this, it seems like the main thing that needs to
 
 I haven't yet looked at putValue in detail, might have to look at how to manage multiple points there too, but I figured it would be worth sharing this info.
 
-Back to [Automation Editor](https://github.com/tecknixia/lmms/wiki)
+Back to [Automation Editor](https://github.com/tecknixia/lmms/wiki/Automation-Editor)
