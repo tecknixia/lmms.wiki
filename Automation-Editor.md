@@ -25,6 +25,7 @@
 
 * [Select, copy, and paste in automation track issue #5157](https://github.com/LMMS/lmms/issues/5157)
 * [autoSelectCopyPaste](https://github.com/tecknixia/lmms/tree/autoSelectCopyPaste) branch
+* Delete Selection
 
 **Move Mode**
 
