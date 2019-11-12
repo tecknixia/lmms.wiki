@@ -18,6 +18,9 @@
 
 **Erase Mode**
 
+* Click Erase
+* Drag Erase
+
 **Select Mode**
 
 * [Select, copy, and paste in automation track issue #5157](https://github.com/LMMS/lmms/issues/5157)
