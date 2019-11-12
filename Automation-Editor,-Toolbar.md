@@ -1,19 +1,65 @@
 # Toolbar
 
+**editActionsToolBar**
+
+`	DropToolBar *editActionsToolBar = addDropToolBarToTop(tr("Edit actions"));`
+
+**editModeGroup**
+
+`	ActionGroup* editModeGroup = new ActionGroup(this);`
+
+**Actions**
+
+* drawAction
+* eraseAction
+* selectAction
+* moveAction
+
 ```
-DropToolBar *editActionsToolBar = addDropToolBarToTop(tr("Edit actions"));
-	ActionGroup* editModeGroup = new ActionGroup(this);
-
-	QAction* drawAction = editModeGroup->addAction(embed::getIconPixmap("edit_draw"),
+	AutomationEditor::s_drawAction = editModeGroup->
+		addAction(embed::getIconPixmap("edit_draw"),
 		tr("Draw mode (Shift+D)"));
-	QAction* eraseAction = editModeGroup->addAction(embed::getIconPixmap("edit_erase"),
-		tr("Erase mode (Shift+E)"));
+	AutomationEditor::s_drawAction->setShortcut(Qt::SHIFT | Qt::Key_D);
+	AutomationEditor::s_drawAction->setChecked(true);
 
-	// these next two lines are in a different format, so I changed them to match the others
-	QAction* selectAction = editModeGroup->addAction(embed::getIconPixmap("edit_select"),
-		tr("Select: Disabled"));
-	QAction* moveAction = editModeGroup->addAction(embed::getIconPixmap("edit_move"),
-		tr("Move: Disabled"));
+	AutomationEditor::s_eraseAction = editModeGroup->
+		addAction(embed::getIconPixmap("edit_erase"),
+		tr("Erase mode (Shift+E)"));
+	AutomationEditor::s_eraseAction->setShortcut(Qt::SHIFT | Qt::Key_E);
+
+	AutomationEditor::s_selectAction = editModeGroup->
+		addAction(embed::getIconPixmap("edit_select"),
+		tr("Select mode (Shift+S)"));
+	AutomationEditor::s_selectAction->setShortcut(Qt::SHIFT | Qt::Key_S);
+
+	AutomationEditor::s_moveAction = editModeGroup->
+		addAction(embed::getIconPixmap("edit_move"),
+		tr("Move Selection mode (Shift+M)"));
+	AutomationEditor::s_moveAction->setShortcut(Qt::SHIFT | Qt::Key_M);
+```
+
+**setEditMode**
+
+```
+void AutomationEditor::setEditMode(AutomationEditor::EditModes mode)
+{
+	if (m_editMode == mode)
+		return;
+
+	m_editMode = mode;
+	switch (mode)
+	{
+	case DRAW:
+	case ERASE:
+	case SELECT:
+		removeSelection();
+		break;
+	case MOVE:
+		m_selValuesForMove.clear();
+		getSelectedValues(m_selValuesForMove);
+	}
+	update();
+}
 ```
 
 ```
