@@ -7,7 +7,7 @@ I will attempt to record how the code works as I learn how it functions.
 # Editors
 
 * [Automation Editor](https://github.com/tecknixia/lmms/wiki/Automation-Editor)
-* [Song Editor](https://broken_link)
+* [Song Editor](https://github.com/tecknixia/lmms/wiki/Song-Editor)
 * [Piano Roll](https://broken_link)
 * [Beat and Bassline Editor](https://broken_link)
 
