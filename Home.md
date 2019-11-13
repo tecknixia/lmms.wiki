@@ -8,7 +8,7 @@ I will attempt to record how the code works as I learn how it functions.
 
 * [Automation Editor](https://github.com/tecknixia/lmms/wiki/Automation-Editor)
 * [Song Editor](https://github.com/tecknixia/lmms/wiki/Song-Editor)
-* [Piano Roll](https://broken_link)
+* [Piano Roll](https://github.com/tecknixia/lmms/wiki/Piano-Roll)
 * [Beat and Bassline Editor](https://github.com/tecknixia/lmms/wiki/Beat-and-Bassline-Editor)
 
 # Other Stuff
