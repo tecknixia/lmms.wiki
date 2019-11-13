@@ -1,22 +1,20 @@
-**Arrow keys**
+**Scroll Up and Down**
 
-* Scrolls Up and Down
+* Up Arrow
+* Down Arrow
 
-**ctrl + a**
+**Select All**
 
-* Select All
+* ctrl + a
 
-**Backspace**
+**Deletes selection**
 
-* Deletes selection
+* Backspace
+* Delete
 
-**Delete**
+**Set position back to zero**
 
-* Deletes selection
-
-**Home**
-
-* Sets position back to zero
+* Home
 
 Back to [Automation Editor](https://github.com/tecknixia/lmms/wiki/Automation-Editor)
 
