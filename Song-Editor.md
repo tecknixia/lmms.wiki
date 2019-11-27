@@ -2,7 +2,6 @@
 * Mouse Icons
 * Keyboard Functions
 * Mouse Functions
-
 * PositionLine
 * SongEditor
 * TrackContainerView
@@ -11,6 +10,7 @@
 * PatternView
 
 **Draw Mode**
+
 **Select Mode**
 
 Back to [Home](https://github.com/tecknixia/lmms/wiki)
