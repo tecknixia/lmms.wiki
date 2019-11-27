@@ -1,5 +1,6 @@
 * Toolbar
 * Mouse Icons
+* QWidget
 * Keyboard Functions
 * Mouse Functions
 * PositionLine
