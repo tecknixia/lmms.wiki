@@ -1,6 +1,16 @@
+* Toolbar
+* Mouse Icons
+* Keyboard Functions
+* Mouse Functions
+
 * PositionLine
 * SongEditor
- * PatternView
+* TrackContainerView
+* TrackContentObject
+* RubberBand
+* PatternView
 
+**Draw Mode**
+**Select Mode**
 
 Back to [Home](https://github.com/tecknixia/lmms/wiki)
