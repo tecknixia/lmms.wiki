@@ -54,17 +54,20 @@ Um... what?!
 
 Let me try again in normal language.
 
-	if the difference in ticks between the tick the mouse moved to and the start
-	of the selection is greater than zero, and if the start click of the selection
-	plus the number of ticks the selection was moved is less than zero, then set
-	the variable ticks_diff to the negative of the start tick of the selection area
-	else, if the sum of the select box start tick, the length of the ticks between
-	the tick at the start of the selection area and the current tick the mouse moved
-	to, and the length between the tick at the start of moving the selection and the
-	current tick the mouse moved to is less than zero, then set the variable
-	ticks_diff to the negative of the sum of the tick at the start of the selection
-	area, and the amount of ticks between the start of the selection area and the
-	current tick the mouse moved to
+* if the difference in ticks between the tick the mouse moved to and the start
+	of the selection is greater than zero
+* and if the start click of the selection plus the number of ticks the selection
+	was moved is less than zero
+* then set the variable ticks_diff to the negative of the start tick of the
+	selection area.
+* else, if the sum of the select box start tick, the length of the ticks between
+	the tick at the start of the selection area and the current tick the
+	mouse moved to
+* and the length between the tick at the start of moving the selection and the
+	current tick the mouse moved to is less than zero
+* then set the variable	ticks_diff to the negative of the sum of the tick at the
+	start of the selection area and the amount of ticks between the start of
+	the selection area and the current tick the mouse moved to
 
 Um... what?!
 
