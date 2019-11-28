@@ -44,8 +44,26 @@ getSelectedValues(m_selValuesForMove);
     If m_selectedTick is greater than zero
     and if m_selectStartTick plus ticks_diff is less than zero
     then set ticks_diff equal to the negative of m_selectStartTick
+```
+	if(m_selectedTick > 0)
+	{
+		if((int) m_selectStartTick + ticks_diff < 0)
+		{
+			ticks_diff = -m_selectStartTick;
+		}
+	}
+```
     else, if m_selectStartTick plus m_selectedTick plus ticks_diff is less than zero
     then set ticks_diff to the negative of m_selectStartTick plus m_selectedTick
+```
+	else
+	{
+		if((int) m_selectStartTick + m_selectedTick + ticks_diff < 0)
+		{
+			ticks_diff = -(m_selectStartTick + m_selectedTick);
+		}
+	}
+```
     after that, increment m_selectStartTick by the amount of ticks_diff
 
 Um... what?!
