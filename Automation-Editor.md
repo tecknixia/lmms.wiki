@@ -31,6 +31,6 @@
 
 **Move Mode**
 
-* Move a selection 
+* [Move a Selection](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Move-Selection)
 
 Back to [Home](https://github.com/tecknixia/lmms/wiki)
