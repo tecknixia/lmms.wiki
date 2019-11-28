@@ -65,7 +65,9 @@ getSelectedValues(m_selValuesForMove);
 	}
 ```
     after that, increment m_selectStartTick by the amount of ticks_diff
-
+```
+m_selectStartTick += ticks_diff;
+```
 Um... what?!
 
 ----
