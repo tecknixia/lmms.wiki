@@ -1,3 +1,5 @@
+# Move A Selection
+
 **When** `MOVE` **mode is entered:**
 -  the array that holds the values for moving is cleared and a function called `getSelectedValues` is run
 ```
@@ -87,3 +89,5 @@ After further experimentation. It seems this has something to do with not lettin
 - `m_selValuesForMove` is set to the new array
 - `m_moveStartTick` is set to the new mouse tick
 - `m_moveStartLevel` is set to the new mouse level
+
+Back to [Automation Editor](https://github.com/tecknixia/lmms/wiki/Automation-Editor)
