@@ -31,7 +31,7 @@
 
 **Move Mode**
 
-**when** `MOVE` **mode is entered:**
+**When** `MOVE` **mode is entered:**
 -  the array that holds the values for moving is cleared and a function called `getSelectedValues` is run
 ```
 m_selValuesForMove.clear();
@@ -39,7 +39,7 @@ getSelectedValues(m_selValuesForMove);
 ```
 - `m_selValuesForMove` holds the values for the selection area
 
-**when** `mouseMove` **and** `LeftButton` **and** `m_editMode = MOVE` **with points selected:**
+**When** `mouseMove` **and** `LeftButton` **and** `m_editMode = MOVE` **with points selected:**
 
     If m_selectedTick is greater than zero
     and if m_selectStartTick plus ticks_diff is less than zero
