@@ -1,4 +1,4 @@
-#Move Point With Double Click
+# Move Point With Double Click
 
 Allows user to double click an automation point in the Automation Editor, and enter new number to adjust the y level for that point.  It also improves mouse cursor interaction with the point, and shows the point's Y level when mouse cursor is over a point.  
 
