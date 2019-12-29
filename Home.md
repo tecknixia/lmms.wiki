@@ -4,6 +4,9 @@ I will attempt to record how the code works as I learn how it functions.
 
 # Core
 
+* Automation Pattern
+
+
 # GUI
 
 * [Editors](https://github.com/tecknixia/lmms/wiki/Editors)
