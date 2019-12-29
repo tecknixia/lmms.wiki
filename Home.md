@@ -4,8 +4,9 @@ I will attempt to record how the code works as I learn how it functions.
 
 # Core
 
-# Editors
+# GUI
 
+* [Editors](https://github.com/tecknixia/lmms/wiki/Editors)
 * [Automation Editor](https://github.com/tecknixia/lmms/wiki/Automation-Editor)
 * [Song Editor](https://github.com/tecknixia/lmms/wiki/Song-Editor)
 * [Piano Roll](https://github.com/tecknixia/lmms/wiki/Piano-Roll)
