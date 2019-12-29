@@ -4,8 +4,9 @@ I will attempt to record how the code works as I learn how it functions.
 
 # Core
 
+* Audio
 * Automation Pattern
-
+* MIDI
 
 # GUI
 
