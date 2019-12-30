@@ -7,6 +7,7 @@ I will attempt to record how the code works as I learn how it functions.
 * Audio
 * Automation Pattern
 * MIDI
+* [Oscillator](https://github.com/curlymorphic/lmms/wiki/LMMS-Oscillator-Class)
 
 # GUI
 
