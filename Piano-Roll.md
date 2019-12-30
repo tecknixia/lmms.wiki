@@ -17,13 +17,12 @@ NoteVector::ConstIterator it = notes.begin()+notes.size()-1;
 
 * `m_action == ActionMoveNote`
 
-* ```
+* 
+```
 dragNotes( me->x(), me->y(),
 				me->modifiers() & Qt::AltModifier,
 				me->modifiers() & Qt::ShiftModifier,
 				me->modifiers() & Qt::ControlModifier );
 ```
-
-
 
 Back to [Home](https://github.com/tecknixia/lmms/wiki)
