@@ -1,4 +1,4 @@
-# Editors
+# GUI - Editors
 
 * [Automation Editor](https://github.com/tecknixia/lmms/wiki/Automation-Editor)
 * [Song Editor](https://github.com/tecknixia/lmms/wiki/Song-Editor)
