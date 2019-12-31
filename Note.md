@@ -5,16 +5,21 @@ Notes are used to trigger sounds, and are represented as bars in the Piano Roll.
 * LMMS_EXPORT
 * Serializing Object
 * lessThan
-* classNodeName
 
-returns string `"note"`
+### classNodeName
 
-* nodeName
+* returns string `"note"`
 
-runs classNodeName
+### nodeName
 
-* saveSettings
-* loadSettings
+* runs classNodeName
+
+### saveSettings
+
+* sets attributes (key, vol, pan, len, pos) to parent object
+
+### loadSettings
+
 ## Selection
 * `bool m_selected`
 * setSelected
