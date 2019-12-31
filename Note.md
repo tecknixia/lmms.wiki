@@ -15,7 +15,7 @@ runs classNodeName
 
 * saveSettings
 * loadSettings
-# Selection
+#2 Selection
 * `bool m_selected`
 * setSelected
 * selected
