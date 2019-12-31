@@ -15,14 +15,14 @@ runs classNodeName
 
 * saveSettings
 * loadSettings
-#2 Selection
+## Selection
 * `bool m_selected`
 * setSelected
 * selected
 
 returns `m_selected`
 
-# Key
+## Key
 * `int m_oldKey`
 * `int m_key`
 * Keys
@@ -38,7 +38,7 @@ returns `m_oldKey`
 
 returns `m_key`
 
-# Volume
+## Volume
 * `volume_t m_volume`
 * Note Default Volume
 * setVolume
@@ -46,7 +46,7 @@ returns `m_key`
 
 returns `m_volume`
 
-# Panning
+## Panning
 * `panning_t m_panning`
 * Note Default Panning
 * setPanning
@@ -54,7 +54,7 @@ returns `m_volume`
 
 returns m_panning
 
-# Midi - Position and Length
+## Midi - Position and Length
 * `bool m_isPlaying`
 * setIsPlaying
 * isPlaying
