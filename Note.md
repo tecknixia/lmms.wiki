@@ -6,16 +6,22 @@ Notes are used to trigger sounds, and are represented as bars in the Piano Roll.
 * Serializing Object
 * lessThan
 * classNodeName
+
 returns string `"note"`
+
 * nodeName
+
 runs classNodeName
+
 * saveSettings
 * loadSettings
 # Selection
 * `bool m_selected`
 * setSelected
 * selected
+
 returns `m_selected`
+
 # Key
 * `int m_oldKey`
 * `int m_key`
@@ -24,27 +30,37 @@ returns `m_selected`
 * Note Default Key
 * setOldKey
 * oldKey
+
 returns `m_oldKey`
+
 * setKey
 * key
+
 returns `m_key`
+
 # Volume
 * `volume_t m_volume`
 * Note Default Volume
 * setVolume
 * getVolume
+
 returns `m_volume`
+
 # Panning
 * `panning_t m_panning`
 * Note Default Panning
 * setPanning
 * getPanning
+
 returns m_panning
+
 # Midi - Position and Length
 * `bool m_isPlaying`
 * setIsPlaying
 * isPlaying
+
 returns `m_isPlaying`
+
 * `MidiTime m_oldPos`
 * `MidiTime m_oldLength`
 * `MidiTime m_length`
@@ -52,31 +68,47 @@ returns `m_isPlaying`
 * Note Length
 * setOldLength
 * oldLength
+
 returns `m_oldLength`
+
 * setLength
 * quantizeLength
 * length
+
 returns `m_length`
+
 * Note Position
 * setOldPos
 * oldPos
+
 returns `m_oldPos`
+
 * setPos
 * quantizePos
 * quantized
 * pos
+
 returns `m_pos`
+
 * pos(basePos)
+
 returns position minus base position
+
 * endPos
+
 returns position plus length
+
 * midiVelocity
+
 returns result of qMin with 2 arguments: MidiMaxVelocity, and result of getVolume() divided by DefaultVolume
+
 # Detuning
 * `DetuningHelper * m_detuning`
 * Detuning Helper
 * detuning
+
 returns m_detuning
+
 * hasDetuningInfo
 * withinRange
 * createDetuning
