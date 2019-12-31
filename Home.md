@@ -8,6 +8,7 @@ I will attempt to record how the code works as I learn how it functions.
 * Automation Pattern
 * [Main](https://github.com/tecknixia/lmms/wiki/Main)
 * MIDI
+* [Note](https://github.com/tecknixia/lmms/wiki/Note)
 * [Oscillator](https://github.com/curlymorphic/lmms/wiki/LMMS-Oscillator-Class)
 
 # GUI
