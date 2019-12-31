@@ -20,12 +20,16 @@ Notes are used to trigger sounds, and are represented as bars in the Piano Roll.
 
 ### loadSettings
 
+----
+
 ## Selection
 * `bool m_selected`
 * setSelected
 * selected
 
 returns `m_selected`
+
+----
 
 ## Key
 * `int m_oldKey`
@@ -47,6 +51,8 @@ returns `m_selected`
 
 * returns `m_key`
 
+----
+
 ## Volume
 * `volume_t m_volume`
 * Note Default Volume
@@ -58,6 +64,8 @@ returns `m_selected`
 ### getVolume
 
 * returns `m_volume`
+
+----
 
 ## Panning
 * `panning_t m_panning`
@@ -120,6 +128,8 @@ returns `m_selected`
 
 * returns result of qMin with 2 arguments: MidiMaxVelocity, and result of getVolume() divided by DefaultVolume
 
+----
+
 # Detuning
 * `DetuningHelper * m_detuning`
 * Detuning Helper
@@ -132,6 +142,8 @@ returns `m_selected`
 ### withinRange
 ### createDetuning
 ### Note Detuning
+
+----
 
 # NoteVector
 * `typedef QVector<Note *> NoteVector`
