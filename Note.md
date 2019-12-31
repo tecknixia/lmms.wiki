@@ -82,16 +82,16 @@ returns `m_selected`
 
 # Midi - Position and Length
 * `bool m_isPlaying`
+* `MidiTime m_oldPos`
+* `MidiTime m_oldLength`
+* `MidiTime m_length`
+* `MidiTime m_pos`
 * setIsPlaying
 
 ### isPlaying
 
 * returns `m_isPlaying`
 
-### `MidiTime m_oldPos`
-### `MidiTime m_oldLength`
-### `MidiTime m_length`
-### `MidiTime m_pos`
 ### Note Length
 ### setOldLength
 
