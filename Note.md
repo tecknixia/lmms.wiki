@@ -34,46 +34,49 @@ returns `m_selected`
 * Octaves
 * Note Default Key
 * setOldKey
-* oldKey
 
-returns `m_oldKey`
+### oldKey
 
-* setKey
+* returns `m_oldKey`
 
-assigns a key to `m_key`
+### setKey
 
-* key
+* assigns a key to `m_key`
 
-returns `m_key`
+### key
+
+* returns `m_key`
 
 ## Volume
 * `volume_t m_volume`
 * Note Default Volume
-* setVolume
 
-assigns a volume to `m_volume`
+### setVolume
 
-* getVolume
+* assigns a volume to `m_volume`
 
-returns `m_volume`
+### getVolume
+
+* returns `m_volume`
 
 ## Panning
 * `panning_t m_panning`
 * Note Default Panning
-* setPanning
+### setPanning
 
-assigns panning to `m_panning`
+* assigns panning to `m_panning`
 
-* getPanning
+### getPanning
 
-returns m_panning
+* returns m_panning
 
 ## Midi - Position and Length
 * `bool m_isPlaying`
 * setIsPlaying
-* isPlaying
 
-returns `m_isPlaying`
+### isPlaying
+
+* returns `m_isPlaying`
 
 * `MidiTime m_oldPos`
 * `MidiTime m_oldLength`
@@ -81,52 +84,55 @@ returns `m_isPlaying`
 * `MidiTime m_pos`
 * Note Length
 * setOldLength
-* oldLength
 
-returns `m_oldLength`
+### oldLength
 
-* setLength
-* quantizeLength
-* length
+* returns `m_oldLength`
 
-returns `m_length`
+### setLength
+### quantizeLength
+### length
 
-* Note Position
-* setOldPos
-* oldPos
+* returns `m_length`
 
-returns `m_oldPos`
+### Note Position
+### setOldPos
+### oldPos
 
-* setPos
-* quantizePos
-* quantized
-* pos
+* returns `m_oldPos`
 
-returns `m_pos`
+### setPos
+### quantizePos
+### quantized
+### pos
 
-* pos(basePos)
+* returns `m_pos`
 
-returns position minus base position
+### pos(basePos)
 
-* endPos
+* returns position minus base position
 
-returns position plus length
+### endPos
 
-* midiVelocity
+* returns position plus length
 
-returns result of qMin with 2 arguments: MidiMaxVelocity, and result of getVolume() divided by DefaultVolume
+### midiVelocity
+
+* returns result of qMin with 2 arguments: MidiMaxVelocity, and result of getVolume() divided by DefaultVolume
 
 # Detuning
 * `DetuningHelper * m_detuning`
 * Detuning Helper
-* detuning
 
-returns m_detuning
+### detuning
 
-* hasDetuningInfo
-* withinRange
-* createDetuning
-* Note Detuning
+* returns m_detuning
+
+### hasDetuningInfo
+### withinRange
+### createDetuning
+### Note Detuning
+
 # NoteVector
 * `typedef QVector<Note *> NoteVector`
 * NoteVector
