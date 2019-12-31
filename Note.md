@@ -34,6 +34,9 @@ returns `m_selected`
 returns `m_oldKey`
 
 * setKey
+
+assigns a key to `m_key`
+
 * key
 
 returns `m_key`
@@ -42,6 +45,9 @@ returns `m_key`
 * `volume_t m_volume`
 * Note Default Volume
 * setVolume
+
+assigns a volume to `m_volume`
+
 * getVolume
 
 returns `m_volume`
@@ -50,6 +56,9 @@ returns `m_volume`
 * `panning_t m_panning`
 * Note Default Panning
 * setPanning
+
+assigns panning to `m_panning`
+
 * getPanning
 
 returns m_panning
