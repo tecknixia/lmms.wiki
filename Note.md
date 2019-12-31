@@ -22,7 +22,7 @@ Notes are used to trigger sounds, and are represented as bars in the Piano Roll.
 
 ----
 
-## Selection
+# Selection
 * `bool m_selected`
 * setSelected
 * selected
@@ -31,7 +31,7 @@ returns `m_selected`
 
 ----
 
-## Key
+# Key
 * `int m_oldKey`
 * `int m_key`
 * Keys
@@ -53,7 +53,7 @@ returns `m_selected`
 
 ----
 
-## Volume
+# Volume
 * `volume_t m_volume`
 * Note Default Volume
 
@@ -67,7 +67,7 @@ returns `m_selected`
 
 ----
 
-## Panning
+# Panning
 * `panning_t m_panning`
 * Note Default Panning
 ### setPanning
@@ -78,7 +78,9 @@ returns `m_selected`
 
 * returns m_panning
 
-## Midi - Position and Length
+----
+
+# Midi - Position and Length
 * `bool m_isPlaying`
 * setIsPlaying
 
