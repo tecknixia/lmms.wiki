@@ -20,6 +20,13 @@ Notes are used to trigger sounds, and are represented as bars in the Piano Roll.
 
 ### loadSettings
 
+* assigns "key" attribute to variable `m_key`
+* assigns "vol" attribute to variable `m_volume`
+* assigns "pan" attribute to variable `m_panning`
+* assigns "len" attribute to variable `m_length`
+* assigns "pos" attribute to variable `m_pos`
+* checks for child nodes and recurses for detuning 
+
 ----
 
 # Selection
