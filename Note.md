@@ -88,12 +88,12 @@ returns `m_selected`
 
 * returns `m_isPlaying`
 
-* `MidiTime m_oldPos`
-* `MidiTime m_oldLength`
-* `MidiTime m_length`
-* `MidiTime m_pos`
-* Note Length
-* setOldLength
+### `MidiTime m_oldPos`
+### `MidiTime m_oldLength`
+### `MidiTime m_length`
+### `MidiTime m_pos`
+### Note Length
+### setOldLength
 
 ### oldLength
 
