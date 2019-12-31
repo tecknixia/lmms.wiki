@@ -25,7 +25,7 @@ Notes are used to trigger sounds, and are represented as bars in the Piano Roll.
 * assigns "pan" attribute to variable `m_panning`
 * assigns "len" attribute to variable `m_length`
 * assigns "pos" attribute to variable `m_pos`
-* checks for child nodes and recurses for detuning 
+* checks for child nodes and recurses for `m_detuning` 
 
 ----
 
