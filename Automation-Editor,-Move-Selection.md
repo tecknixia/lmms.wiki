@@ -39,7 +39,7 @@ m_selectStartTick += ticks_diff;
 ```
 Um... what?!
 
-----
+![selectionBoxMove](https://user-images.githubusercontent.com/50790262/71692396-59d56b00-2d6f-11ea-8c16-c2306f0153ec.png)
 
 Let me try again in normal language.
 
