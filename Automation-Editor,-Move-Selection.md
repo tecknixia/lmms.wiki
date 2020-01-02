@@ -14,14 +14,7 @@ getSelectedValues(m_selValuesForMove);
 - If `m_selectedTick` is greater than zero
 - and if `m_selectStartTick` plus ticks_diff is less than zero
 - then set `ticks_diff` equal to the negative of `m_selectStartTick`
-- else, if `m_selectStartTick` plus `m_selectedTick` plus `ticks_diff` is less than zero
-- then set `ticks_diff` to the negative of `m_selectStartTick` plus `m_selectedTick`
-- after that, increment `m_selectStartTick` by the amount of `ticks_diff`
-----
 
-    If m_selectedTick is greater than zero
-    and if m_selectStartTick plus ticks_diff is less than zero
-    then set ticks_diff equal to the negative of m_selectStartTick
 ```
 	if(m_selectedTick > 0)
 	{
@@ -31,8 +24,10 @@ getSelectedValues(m_selValuesForMove);
 		}
 	}
 ```
-    else, if m_selectStartTick plus m_selectedTick plus ticks_diff is less than zero
-    then set ticks_diff to the negative of m_selectStartTick plus m_selectedTick
+
+- else, if `m_selectStartTick` plus `m_selectedTick` plus `ticks_diff` is less than zero
+- then set `ticks_diff` to the negative of `m_selectStartTick` plus `m_selectedTick`
+
 ```
 	else
 	{
@@ -42,10 +37,13 @@ getSelectedValues(m_selValuesForMove);
 		}
 	}
 ```
-    after that, increment m_selectStartTick by the amount of ticks_diff
+
+- after that, increment `m_selectStartTick` by the amount of `ticks_diff`
+
 ```
 m_selectStartTick += ticks_diff;
 ```
+
 Um... what?!
 
 ![selectionBoxMove](https://user-images.githubusercontent.com/50790262/71692396-59d56b00-2d6f-11ea-8c16-c2306f0153ec.png)
