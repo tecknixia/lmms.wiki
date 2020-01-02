@@ -29,8 +29,6 @@
 * Delete Selection
 * Align points to form a line enhancement
 
-![selectionBoxMove](https://user-images.githubusercontent.com/50790262/71692396-59d56b00-2d6f-11ea-8c16-c2306f0153ec.png)
-
 - If `m_selectedTick` is greater than zero
 - and if `m_selectStartTick` plus ticks_diff is less than zero
 - then set ticks_diff equal to the negative of `m_selectStartTick`
