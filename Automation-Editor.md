@@ -33,40 +33,4 @@
 
 * [Move a Selection](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Move-Selection)
 
-Also, I believe I have figured out how the move works:
-
-**when** `MOVE` **mode is entered:**
--  the array that holds the values for moving is cleared and a function called `getSelectedValues` is run
-```
-m_selValuesForMove.clear();
-getSelectedValues(m_selValuesForMove);
-```
-- `m_selValuesForMove` holds the values for the selection area
-
-**when** `mouseMove` **and** `LeftButton` **and** `m_editMode = MOVE` **with points selected:**
-- a new array is declared for the selected point's new positions
-`timeMap new_selValuesForMove;`
-- **a loop is run which assigns new positions to the new array:**
-- it figures out each point's new position (one at a time)
-- it removes each point from their old position
-`m_pattern->removeValue(it.key());`
-- assigns the new position to a variable
-`new_value_pos = MidiTime(value_bar, value_ticks);`
-- it sets each one into the new array
-```
-	new_selValuesForMove[
-		m_pattern->putValue(
-			new_value_pos, it.value () + level_diff, false
-		)
-	]
-		= it.value() + level_diff;
-```
-- **after loop completes:**
-- `m_selValuesForMove` is set to the new array
-- `m_moveStartTick` is set to the new mouse tick
-- `m_moveStartLevel` is set to the new mouse level 
-
-So, the problem is that the points are being moved and placed with each mouse move, instead of being dragged.  I tried using `setDragValue`, but it seems to condense all the points in the selection to a single point.  So, "how to apply a drag value to multiple points?" seems to be the next question.
-
-
 Back to [Home](https://github.com/tecknixia/lmms/wiki)
