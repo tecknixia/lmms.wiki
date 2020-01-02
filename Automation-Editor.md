@@ -29,6 +29,10 @@
 * Delete Selection
 * Align points to form a line enhancement
 
+file:///home/josh/Pictures/selectionBoxMove.png
+
+
+
 **Move Mode**
 
 * [Move a Selection](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Move-Selection)
