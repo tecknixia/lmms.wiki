@@ -66,10 +66,6 @@ Let me try again in normal language.
 
 Um... what?!
 
-I'm confused.
-
-Edit:
-
 After further experimentation. It seems this has something to do with not letting the edge of the selection box go less than zero, and locking the selection box to the points when moving the the points. There is also one line that I could not figure out it's purpose, but at least I have a general idea now.
 
 - a new array is declared for the selected point's new positions
