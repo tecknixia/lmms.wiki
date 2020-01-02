@@ -156,6 +156,9 @@ returns `m_selected`
 
 # NoteVector
 * `typedef QVector<Note *> NoteVector`
-* NoteVector
+* NoteVector PianoRoll::getSelectedNotes()
+* void PianoRoll::copyToClipboard( const NoteVector & notes ) const
+
+
 
 Back to [Home](https://github.com/tecknixia/lmms/wiki)
