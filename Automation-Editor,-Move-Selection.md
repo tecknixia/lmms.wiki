@@ -103,7 +103,7 @@ void AutomationEditor::removeSelection()
 	m_selectedLevels = 0;
 }
 ```
-It seems I probably drew the diagram wrong.  I think selectStartTick belongs on the corner of the selection, and moves with the selection.
+It seems I probably drew the diagram wrong.  I think `m_selectStartTick` belongs on the corner of the selection, and moves with the selection.
 
 ----
 
