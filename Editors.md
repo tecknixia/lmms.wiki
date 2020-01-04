@@ -1,6 +1,7 @@
 # GUI - Editors
 
 * [Editor integration #1959](https://github.com/LMMS/lmms/issues/1959)
+* [Automation scroll limited by song editor #5254](https://github.com/LMMS/lmms/issues/5254)
 
 ----
 
