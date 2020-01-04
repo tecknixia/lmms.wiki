@@ -46,13 +46,25 @@
 * Delete Selection
 * Align points to form a line enhancement
 
-**Allows selecting below level where clicked**
+**BUG**
 
 ```
-if( level <= m_selectStartLevel )
+else if( mouseEvent->buttons() & Qt::LeftButton
+	&& m_editMode == SELECT
+	&& m_action == SELECT_VALUES )
+{
+	/*
+	// BUG: this causes an issue:
+	//selection area automatically hit bottom
+
+	m_selectedLevels = level - m_selectStartLevel;
+
+	if(level <= m_selectStartLevel)
 	{
 		--m_selectedLevels;
 	}
+	*/
+}
 ```
 
 **Move Mode**
