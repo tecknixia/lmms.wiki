@@ -1,3 +1,7 @@
+* Need to decide whether selections should be movable in SELECT mode
+
+----
+
 * QToolButton
 
 * When user presses the left mouse button `m_moveStartX` and `m_moveStartY` get assigned to the `x` and `y` of the mouse event.
