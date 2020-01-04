@@ -152,4 +152,15 @@ So, the problem is that the points are being moved and placed with each mouse mo
 	quantize
 	make sure points won't go outside boundary conditions
 
+----
+
+**off_ticks**
+
+* `off_ticks` relate to staying within the boundaries and scrolling while dragging
+* `m_currentPosition` relates to horizontal scroll bar
+* `m_mouseDownTick` is set to `m_currentPosition` when drawing a note
+* The difference between `m_mouseDownTick` and `m_currentPosition` is subtracted from `off_ticks`
+* is the result positive or negative?  Subtracting a negative adds values
+
+
 Back to [Automation Editor](https://github.com/tecknixia/lmms/wiki/Automation-Editor)
