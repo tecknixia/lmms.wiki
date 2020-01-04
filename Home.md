@@ -5,7 +5,7 @@ I will attempt to record how the code works as I learn how it functions.
 # Core
 
 * Audio
-* Automation Pattern
+* [Automation Pattern](https://github.com/tecknixia/lmms/wiki/Automation-Pattern)
 * [Main](https://github.com/tecknixia/lmms/wiki/Main)
 * MIDI
 * [Note](https://github.com/tecknixia/lmms/wiki/Note)
