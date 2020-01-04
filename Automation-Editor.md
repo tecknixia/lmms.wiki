@@ -46,6 +46,15 @@
 * Delete Selection
 * Align points to form a line enhancement
 
+** Allows selecting below level where clicked**
+
+```
+if( level <= m_selectStartLevel )
+	{
+		--m_selectedLevels;
+	}
+```
+
 **Move Mode**
 
 * [Move a Selection](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Move-Selection)
