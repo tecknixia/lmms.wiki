@@ -46,7 +46,7 @@
 * Delete Selection
 * Align points to form a line enhancement
 
-** Allows selecting below level where clicked**
+**Allows selecting below level where clicked**
 
 ```
 if( level <= m_selectStartLevel )
