@@ -127,4 +127,14 @@ getSelectedValues(m_selValuesForMove);
 
 So, the problem is that the points are being moved and placed with each mouse move, instead of being dragged.  I tried using `setDragValue`, but it seems to condense all the points in the selection to a single point.  So, "how to apply a drag value to multiple points?" seems to be the next question.
 
+----
+
+// Automation Editor - Drag Points
+
+	me->x() me->y()
+	convert mouse position to tick and level positions
+	handle scroll changes while dragging
+	quantize
+	make sure points won't go outside boundary conditions
+
 Back to [Automation Editor](https://github.com/tecknixia/lmms/wiki/Automation-Editor)
