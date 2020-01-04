@@ -5,7 +5,7 @@
 * [Keyboard Functions](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Keyboard-Functions)
 * [Mouse Functions](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Mouse-Functions)
 
-### off_ticks
+**off_ticks**
 
 * `m_currentPosition` relates to horizontal scroll bar
 * `m_mouseDownTick` is set to `m_currentPosition` when drawing a note
