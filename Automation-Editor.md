@@ -6,6 +6,7 @@
 * Need to fix playhead
 * [Playhead issues #5007](https://github.com/LMMS/lmms/issues/5007)
 * [Select, copy, and paste in automation track #5157](https://github.com/LMMS/lmms/issues/5157)
+* [Min-max limit on Automation track #4563](https://github.com/LMMS/lmms/issues/4563)
 ----
 
 * [Toolbar](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Toolbar)
