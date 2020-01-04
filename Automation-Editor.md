@@ -5,7 +5,7 @@
 * [Improvements for the selection tool #4602](https://github.com/LMMS/lmms/issues/4602)
 * Need to fix playhead
 * [Playhead issues #5007](https://github.com/LMMS/lmms/issues/5007)
-
+* [Select, copy, and paste in automation track #5157](https://github.com/LMMS/lmms/issues/5157)
 ----
 
 * [Toolbar](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Toolbar)
