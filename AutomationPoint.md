@@ -1,6 +1,6 @@
-# Core - AutmPoint - (TODO)
+# Core - AutomationPoint - (TODO)
 
-AutmPoint is a class used for storing information about automation points.  Automation points are GUI control points for the Automation Editor.  Each point will have a `MidiTime` position, y level, and boolean selected value.
+AutomationPoint is a class used for storing information about automation points.  Automation points are GUI control points for the Automation Editor.  Each point will have a `MidiTime` position, y level, and boolean selected value.
 
 * LMMS_EXPORT
 * Serializing Object
@@ -70,6 +70,6 @@ returns `m_selected`
 ----
 
 # PointVector
-* `typedef QVector<AutmPoint *> PointVector`
+* `typedef QVector<AutomationPoint *> PointVector`
 
 Back to [Home](https://github.com/tecknixia/lmms/wiki)
