@@ -8,7 +8,7 @@ AutomationPoint is a class used for storing information about automation points.
 
 ### classNodeName
 
-* returns string `"note"`
+* returns string `"point"`
 
 ### nodeName
 
