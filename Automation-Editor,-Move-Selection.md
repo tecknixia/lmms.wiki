@@ -92,6 +92,20 @@ After further experimentation. It seems this has something to do with not lettin
 
 ----
 
+Ohhh... this shines a light on some things...
+
+```
+void AutomationEditor::removeSelection()
+{
+	m_selectStartTick = 0;
+	m_selectedTick = 0;
+	m_selectStartLevel = 0;
+	m_selectedLevels = 0;
+}
+```
+
+----
+
 Also, I believe I have figured out how the move works:
 
 **when** `MOVE` **mode is entered:**
@@ -136,19 +150,5 @@ So, the problem is that the points are being moved and placed with each mouse mo
 	handle scroll changes while dragging
 	quantize
 	make sure points won't go outside boundary conditions
-
-----
-
-Ohhh... this shines a light on some things...
-
-```
-void AutomationEditor::removeSelection()
-{
-	m_selectStartTick = 0;
-	m_selectedTick = 0;
-	m_selectStartLevel = 0;
-	m_selectedLevels = 0;
-}
-```
 
 Back to [Automation Editor](https://github.com/tecknixia/lmms/wiki/Automation-Editor)
