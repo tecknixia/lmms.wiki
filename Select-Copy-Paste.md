@@ -7,22 +7,26 @@
 -	selected_points --? getSelectedPoints()
 -	getSelectedPoints (see below)
 
--	// to get selected points from Pattern
+### to get selected points from Pattern
 
 -	getSelectedPoints --> m_pattern->points() (AutomationEditor to AutomationPattern)
 -	points() --> return m_points (AutomationPattern <PointVector>)
 -	m_points --> getSelectedPoints (AutomationPattern to AutomationEditor)
--	// should place PointVector operation somewhere in Core not Gui
+
+### should place PointVector operation somewhere in Core not Gui
+
 -	m_points PointVector --> *point (Automation Editor)
 -	loop through PointVector
 -	point->selected() (AutomationEditor to AutomationPoint.h)
 -	selected() --> m_selected (AutomationPoint.h to AutomationPoint.cpp)
 -	checks true or false (AutomationEditor)
--	// adds point to end of vector if true
+
+### adds point to end of vector if true
+
 -	PointVector selectedPoints.push_back(point)
 -	return selectedPoints
 
--	// if selectedPoints is not empty
+### if selectedPoints is not empty
 
 -	copyToClipboard (AutomationEditor) (see below)
 
@@ -30,7 +34,7 @@
 
 -	PointVector selected_points = getSelectedPoints();
 
--	// if selected_points is not empty
+### if selected_points is not empty
 
 -	addJournalCheckpoint
 -	copyToClipboard (AutomationEditor) (see below)
@@ -38,7 +42,7 @@
 -	loop through selected_points
 -	m_pattern->removePoint(point);
 
--	// to remove point
+### to remove point
 
 -	m_pattern->removePoint(point) (AutomationEditor to AutomationPattern)
 -	instrumentTrack()->lock()
@@ -52,7 +56,7 @@
 -	updateLength()
 -	emit dataChanged
 
--	// then
+### then
 
 -	update() and gui->songEditor()->update(); (AutomationEditor)
 
