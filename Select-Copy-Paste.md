@@ -1,4 +1,5 @@
 # GUI - Editors - Automation Editor
+# Select Copy Paste
 
 ## Copy Selection
 
