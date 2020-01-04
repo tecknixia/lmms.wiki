@@ -4,7 +4,7 @@
 ## Copy Selection
 
 -	copySelectedPoints --> PointVector selected_points (AutomationEditor)
--	selected_points --? getSelectedPoints()
+-	selected_points --> getSelectedPoints()
 -	getSelectedPoints (see below)
 
 ### to get selected points from Pattern
