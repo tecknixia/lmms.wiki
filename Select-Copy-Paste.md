@@ -78,3 +78,5 @@
 	AutomationEditor::deleteSelectedPoints()
 
 # add a drawPointDot to AutomationEditor
+
+Back to [Automation Editor](https://github.com/tecknixia/lmms/wiki/Automation-Editor)
