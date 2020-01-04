@@ -7,6 +7,7 @@
 * [Playhead issues #5007](https://github.com/LMMS/lmms/issues/5007)
 * [Select, copy, and paste in automation track #5157](https://github.com/LMMS/lmms/issues/5157)
 * [Min-max limit on Automation track #4563](https://github.com/LMMS/lmms/issues/4563)
+* [Off-grid automation points are not dragable. #4049](https://github.com/LMMS/lmms/issues/4049)
 ----
 
 * [Toolbar](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Toolbar)
