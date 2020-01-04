@@ -7,6 +7,7 @@
 * `m_currentPosition` relates to horizontal scroll bar
 * `m_mouseDownTick` is set to `m_currentPosition` when drawing a note
 * The difference between `m_mouseDownTick` and `m_currentPosition` is subtracted from `off_ticks`
+* What does this mean?
 
 **Automation Pattern**
 
