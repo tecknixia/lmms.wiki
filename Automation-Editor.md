@@ -3,6 +3,7 @@
 * Need to decide whether to keep the MOVE tool, or to use like Piano Roll
 * Need to decide whether selections should be movable in SELECT mode
 * [Improvements for the selection tool #4602](https://github.com/LMMS/lmms/issues/4602)
+----
 * [Off-grid automation points are not dragable. #4049](https://github.com/LMMS/lmms/issues/4049)
 * [Min-max limit on Automation track #4563](https://github.com/LMMS/lmms/issues/4563)
 * Need to fix playhead
