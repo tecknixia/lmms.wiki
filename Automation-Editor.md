@@ -4,6 +4,7 @@
 * Mouse Icons
 * [Keyboard Functions](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Keyboard-Functions)
 * [Mouse Functions](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Mouse-Functions)
+* `m_currentPosition` = position of horizontal scroll
 
 **Automation Pattern**
 
