@@ -1,4 +1,4 @@
-// Automation Editor - Copy Selection
+# GUI - Editors - Automation Editor - Copy Selection
 
 	copySelectedPoints --> PointVector selected_points (AutomationEditor)
 	selected_points --? getSelectedPoints()
@@ -23,7 +23,7 @@
 
 	copyToClipboard (AutomationEditor) (see below)
 
-// Automation Editor - Cut Selection
+# GUI - Editors - Automation Editor - Cut Selection
 
 	PointVector selected_points = getSelectedPoints();
 
@@ -53,14 +53,14 @@
 
 	update() and gui->songEditor()->update(); (AutomationEditor)
 
-// Automation Editor - Copy to Clipboard
+# GUI - Editors - Automation Editor - Copy to Clipboard
 
 	create dataFile element to store information called "point_list"
 	loop through PointVector and create clip points for clipboard
 	and save state for each one
 	set the data in a clip_content variable and set to clipboard
 
-// Automation Editor - Paste Points
+# GUI - Editors - Automation Editor - Paste Points
 
 	check that clipboard is not empty
 	create node list
@@ -70,8 +70,8 @@
 	if at least one note gets pasted, then update song and song editor
 
 
-// Automation Editor - Delete Selected Points
+# GUI - Editors - Automation Editor - Delete Selected Points
 
-AutomationEditor::deleteSelectedPoints()
+	AutomationEditor::deleteSelectedPoints()
 
-// later add a drawPointDot to AutomationEditor
+# add a drawPointDot to AutomationEditor
