@@ -5,13 +5,6 @@
 * [Keyboard Functions](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Keyboard-Functions)
 * [Mouse Functions](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Mouse-Functions)
 
-**off_ticks**
-
-* `m_currentPosition` relates to horizontal scroll bar
-* `m_mouseDownTick` is set to `m_currentPosition` when drawing a note
-* The difference between `m_mouseDownTick` and `m_currentPosition` is subtracted from `off_ticks`
-* What does this mean?
-
 **Automation Pattern**
 
 * [Time Map](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Time-Map)
