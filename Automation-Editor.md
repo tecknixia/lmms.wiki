@@ -5,6 +5,7 @@
 * [Keyboard Functions](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Keyboard-Functions)
 * [Mouse Functions](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Mouse-Functions)
 * `m_currentPosition` = position of horizontal scroll
+* good idea to change `m_currentPosition` to `m_currentScrollPos`?
 
 **Automation Pattern**
 
