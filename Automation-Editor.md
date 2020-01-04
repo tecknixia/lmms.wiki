@@ -1,5 +1,7 @@
 # Automation Editor
 
+* Need to decide whether to keep the MOVE tool, or to use like Piano Roll
+* Need to decide whether selections should be movable in SELECT mode
 * [Toolbar](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Toolbar)
 * Mouse Icons
 * [Keyboard Functions](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Keyboard-Functions)
