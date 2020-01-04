@@ -1,3 +1,5 @@
+# Core - Automation Pattern
+
 - m_pattern->addJournalCheckPoint()
 - m_pattern->addObject()
 - m_pattern->addPoint()
@@ -18,3 +20,5 @@
 - m_pattern->setDragValue()
 - m_pattern->setTension()
 - m_pattern->valuesAfter()
+
+Back to [Home](https://github.com/tecknixia/lmms/wiki)
