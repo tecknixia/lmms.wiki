@@ -86,4 +86,14 @@ private:
 NoteVector m_notes;
 ```
 
+* In `AutomationPattern.cpp`:
+
+```
+PointVector AutomationPattern::mapVector()
+{
+	// get note-vector of current pattern
+	const PointVector & points = points();
+}
+```
+
 Back to [Home](https://github.com/tecknixia/lmms/wiki)
