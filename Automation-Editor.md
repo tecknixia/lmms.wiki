@@ -1,6 +1,6 @@
 # Automation Editor
 
-* Use PointVector to get points from MidiTime map
+* Use PointVector to get points from [Time Map](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Time-Map)
 * Use AutomationPoint to determine whether selected or not
 * Need to decide whether to keep the MOVE tool, or to use like Piano Roll
 * Need to decide whether selections should be movable in SELECT mode
@@ -23,10 +23,6 @@
 * Mouse Icons
 * [Keyboard Functions](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Keyboard-Functions)
 * [Mouse Functions](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Mouse-Functions)
-
-**Automation Pattern**
-
-* [Time Map](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Time-Map)
 
 **Draw Mode**
 
