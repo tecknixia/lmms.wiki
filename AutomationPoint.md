@@ -71,5 +71,19 @@ returns `m_selected`
 
 # PointVector
 * `typedef QVector<AutomationPoint *> PointVector`
+* In `AutomationPattern.h`:
+```
+public:
+
+inline const PointVector & points() const
+	{
+		return m_points;
+	}
+```
+```
+private:
+
+NoteVector m_notes;
+```
 
 Back to [Home](https://github.com/tecknixia/lmms/wiki)
