@@ -1,4 +1,4 @@
-# Automation Editor
+# GUI - Editors - Automation Editor
 
 * Use PointVector to get points from [Time Map](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Time-Map)
 * Use AutomationPoint to determine whether selected or not
