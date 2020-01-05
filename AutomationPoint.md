@@ -71,7 +71,9 @@ returns `m_selected`
 
 # PointVector
 * `typedef QVector<AutomationPoint *> PointVector`
-* In `AutomationPattern.h`:
+
+**AutomationPattern.h**
+
 ```
 public:
 
@@ -86,7 +88,7 @@ private:
 NoteVector m_notes;
 ```
 
-* In `AutomationPattern.cpp`:
+**AutomationPattern.cpp**
 
 ```
 PointVector AutomationPattern::mapVector()
