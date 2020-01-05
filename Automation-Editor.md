@@ -1,5 +1,7 @@
 # Automation Editor
 
+* Use PointVector to get points from MidiTime map
+* Use AutomationPoint to determine whether selected or not
 * Need to decide whether to keep the MOVE tool, or to use like Piano Roll
 * Need to decide whether selections should be movable in SELECT mode
 * [Improvements for the selection tool #4602](https://github.com/LMMS/lmms/issues/4602)
