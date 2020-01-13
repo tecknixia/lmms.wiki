@@ -37,6 +37,56 @@ Set `created_new_point` pointer to result of `addPoint`, which should return a p
 created_new_point = m_pattern->addPoint(newPoint);
 ```
 
+Reset `it` so that it can be used for ops (move, resize) after this code-block
+
+```
+it = points.begin();
+while(it != points.end() && *it != created_new_point)
+{
+	++it;
+}
+```
+
+Set new pointer `current_point` to the... uh, iterator number?  I don't understand this.
+
+```
+AutomationPoint * current_point = *it;
+```
+
+Assign `current_point` to `m_currentPoint`
+
+```
+m_currentPoint = current_point;
+```
+
+Record mouse click position
+
+```
+m_mouseDownTick = m_currentPosition;
+m_mouseDownLevel = m_selectStartLevel;
+```
+
+Create new boolean `first` and set to `true`
+
+```
+bool first = true;
+```
+
+Loop through point vector, and I still don't get this...
+
+```
+AutomationPoint *point = *it;
+```
+
+Remember note starting positions
+
+```
+point->setOldTick(point->tick());
+point->setOldLevel(point->level());
+```
+
+
+
 **Automation Pattern - Add Point**
 
 **Mouse Move Event**
