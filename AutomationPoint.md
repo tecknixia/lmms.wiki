@@ -4,11 +4,11 @@ AutomationPoint is a class used for storing information about automation points.
 
 Each point will have:
 
-* `MidiTime` position (tick)
-* y level
-* old tick
-* old level
-* boolean selected value.
+* X position `MidiTime m_tick`
+* Y position `float m_level`
+* old tick `MidiTime m_oldTick`
+* old level `float m_oldLevel`
+* boolean value `bool m_selected`
 
 **Details**
 
