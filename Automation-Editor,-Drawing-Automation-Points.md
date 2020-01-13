@@ -95,6 +95,11 @@ point->setOldLevel(point->level());
 
 **Draw Automation Point**
 * drawAutomationPoint()
+* **ERROR:** request for member ‘tick’ in ‘it’, which is of non-class type ‘QVector<AutomationPoint*>::iterator {aka AutomationPoint**}’
+
+```
+int x = xCoordOfTick( it.tick() );
+```
 
 Back to [Automation Editor](https://github.com/tecknixia/lmms/wiki/Automation-Editor)
 
