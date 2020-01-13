@@ -27,6 +27,7 @@
 **Draw Mode**
 
 * Draw Point
+* drawAutomationPoint()
 * [Move Point - Drag](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Dragging-Automation-Points)
 * [Cancel Drag - Right Click](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Cancel-Drag-With-Right-Click)
 * [Move Point - Wheel Scroll](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Point-Wheel-Scroll)
