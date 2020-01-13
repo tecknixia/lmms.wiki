@@ -20,8 +20,29 @@ If left mouse button is pressed, within DRAW mode, declare boolean `is_new_point
 
 * QUESTION... what does `m_pattern->addJournalCheckPoint()` do?  Is it a save point?
 
+Create a new Automation Point object.
+
+```
+AutomationPoint newPoint(pos_ticks, level);
+```
+
+Select new point by setting new object's `selected` property to `true`.
+
+```
+newPoint.setSelected(true);
+```
+Set `created_new_point` pointer to result of addPoint, which should return a pointer.
+
+```
+created_new_point = m_pattern->addPoint(newPoint);
+```
+
+**Automation Pattern - Add Point**
+
 **Mouse Move Event**
+
 **Paint Event**
+
 **Draw Automation Point**
 * drawAutomationPoint()
 
