@@ -1,7 +1,6 @@
 # Drawing Automation Points
 
-* [setDragValue()](https://github.com/tecknixia/lmms/wiki/AutomationEditor,-setDragValue())
-* [Cancel drag with right click](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Cancel-Drag-With-Right-Click)
+* drawAutomationPoint()
 
 Back to [Automation Editor](https://github.com/tecknixia/lmms/wiki/Automation-Editor)
 
