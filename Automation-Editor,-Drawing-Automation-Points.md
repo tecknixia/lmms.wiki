@@ -78,7 +78,7 @@ Loop through point vector, and I still don't get this...
 AutomationPoint *point = *it;
 ```
 
-Remember note starting positions
+Remember note starting positions.  **ERROR:** binding ‘const MidiTime’ to reference of type ‘MidiTime&’ discards qualifiers...?
 
 ```
 point->setOldTick(point->tick());
