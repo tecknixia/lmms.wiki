@@ -6,9 +6,9 @@ Each point will have:
 
 * X position `MidiTime m_tick`
 * Y position `float m_level`
-* old tick `MidiTime m_oldTick`
-* old level `float m_oldLevel`
-* boolean value `bool m_selected`
+* Old tick `MidiTime m_oldTick`
+* Old level `float m_oldLevel`
+* Boolean value `bool m_selected`
 
 **Details**
 
