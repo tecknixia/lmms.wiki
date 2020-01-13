@@ -31,7 +31,7 @@ Select new point by setting new object's `selected` property to `true`.
 ```
 newPoint.setSelected(true);
 ```
-Set `created_new_point` pointer to result of addPoint, which should return a pointer.
+Set `created_new_point` pointer to result of `addPoint`, which should return a pointer.
 
 ```
 created_new_point = m_pattern->addPoint(newPoint);
