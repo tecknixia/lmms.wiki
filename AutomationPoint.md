@@ -1,6 +1,16 @@
 # Core - AutomationPoint - (TODO)
 
-AutomationPoint is a class used for storing information about automation points.  Automation points are GUI control points for the Automation Editor.  Each point will have a `MidiTime` position, y level, and boolean selected value.
+AutomationPoint is a class used for storing information about automation points.  Automation points are GUI control points for the Automation Editor.
+
+Each point will have:
+
+* `MidiTime` position (tick)
+* y level
+* old tick
+* old level
+* boolean selected value.
+
+**Details**
 
 * LMMS_EXPORT
 * Serializing Object
