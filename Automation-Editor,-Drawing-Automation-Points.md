@@ -1,5 +1,26 @@
 # Drawing Automation Points
 
+**Mouse Press Event**
+
+If mouse event Y is greater than TOP_MARGIN then continue.  If not, don't.  Get level of y mouse event `getLevel()`.  If x mouse event is greater than or equal to VALUES_WIDTH, then continue.  If not, then don't.  Use x to determine ticks position.  Get current pattern from `AutomationPattern` and place into a `NoteVector`.
+
+* QUESTION... is the NoteVector holding pointers, or reading the addresses from pointers?
+* QUESTION... what happens if the pattern is empty?
+
+Declare an iterator for the point vector.
+
+* QUESTION... what does `points.begin()+points.size()-1` do?  Beginning point plus number of points minus one.  Does this set the number (or range) of iterations?
+
+Set pointer to last point as `*lastPoint`.  Loop through point vector.  Declare iterator as `*point`.  If mouse tick position is greater than or equal to the point's position AND `point+1` is the last point or the position is less than or equal to `point+1`'s position AND `pos_ticks <= point->tick() + MidiTime::ticksPerBar() * 12 / m_ppb`
+AND mouse `level` is equal to the point's level or the mouse's right button is pressed, then break the loop and continue, otherwise keep looping.
+
+* QUESTION... well, I have lots of questions...
+
+
+
+**Mouse Move Event**
+**Paint Event**
+**Draw Automation Point**
 * drawAutomationPoint()
 
 Back to [Automation Editor](https://github.com/tecknixia/lmms/wiki/Automation-Editor)
