@@ -4,6 +4,10 @@
 
 If mouse event Y is greater than TOP_MARGIN then continue.  If not, don't.  Get level of y mouse event `getLevel()`.  If x mouse event is greater than or equal to VALUES_WIDTH, then continue.  If not, then don't.  Use x to determine ticks position.  Get current pattern from `AutomationPattern` and place into a `PointVector`.
 
+```
+const PointVector & points = m_pattern->getPoints();
+```
+
 * QUESTION... is the PointVector holding pointers, or reading the addresses from pointers?
 * QUESTION... what happens if the pattern is empty?
 
