@@ -8,7 +8,7 @@ If mouse event Y is greater than TOP_MARGIN then continue.  If not, don't.  Get 
 const PointVector & points = m_pattern->getPoints();
 ```
 
-* QUESTION... is the PointVector holding pointers, or reading the addresses from pointers?
+* QUESTION... does the `&` symbol here mean that the variable `points` now points to the original points from `AutomationPattern`?
 * QUESTION... what happens if the pattern is empty?
 
 Declare an iterator for the point vector.
