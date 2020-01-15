@@ -9,7 +9,7 @@ const PointVector & points = m_pattern->getPoints();
 ```
 
 * QUESTION... does the `&` symbol here mean that the variable `points` now points to the original points from `AutomationPattern`?
-* QUESTION... what happens if the pattern is empty?
+* QUESTION... what happens if `m_pattern` is empty?
 
 Declare an iterator for the point vector.
 
