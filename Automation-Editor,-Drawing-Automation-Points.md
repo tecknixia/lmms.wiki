@@ -24,7 +24,7 @@ AND mouse `level` is equal to the point's level or the mouse's right button is p
 
 * QUESTION... well, I have lots of questions...
 
-If left mouse button is pressed, within DRAW mode, declare boolean `is_new_point` and set to `false`, create a null pointer called created_new_point.  Check if at end of vector because no points were clicked on.  If so, set `is_new_point` to `true`.  Then `m_pattern->addJournalCheckPoint()` (this adds a record to the project history, for undo/redo.)
+If left mouse button is pressed, within DRAW mode, declare boolean `is_new_point` and set to `false`, create a null pointer called created_new_point.  Check if at end of vector because no points were clicked on.  If so, set `is_new_point` to `true`.  Then `m_pattern->addJournalCheckPoint()` (which adds a record to the project history, for undo/redo.)
 
 Create a new Automation Point object.
 
