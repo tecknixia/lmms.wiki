@@ -13,6 +13,10 @@ const PointVector & points = m_pattern->getPoints();
 
 Declare an iterator for the point vector.
 
+```
+PointVector::ConstIterator it = points.begin()+points.size()-1;
+```
+
 * QUESTION... what does `points.begin()+points.size()-1` do?  Beginning point plus number of points minus one.  Does this set the number (or range) of iterations?
 
 Set pointer to last point as `*lastPoint`.  Loop through point vector.  Declare iterator as `*point`.  If mouse tick position is greater than or equal to the point's position AND `point+1` is the last point or the position is less than or equal to `point+1`'s position AND `pos_ticks <= point->tick() + MidiTime::ticksPerBar() * 12 / m_ppb`
