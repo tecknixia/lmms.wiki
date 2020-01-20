@@ -30,4 +30,14 @@ dragNotes( me->x(), me->y(),
 				me->modifiers() & Qt::ControlModifier );
 ```
 
+**Pattern::addNote**
+
+`m_notes` is a `NoteVector` in `Pattern.cpp`.  [std::upperbound](https://en.cppreference.com/w/cpp/algorithm/upper_bound)
+
+```
+instrumentTrack()->lock();
+m_notes.insert(std::upper_bound(m_notes.begin(), m_notes.end(), new_note, Note::lessThan), new_note);
+instrumentTrack()->unlock();
+```
+
 Back to [Home](https://github.com/tecknixia/lmms/wiki)
