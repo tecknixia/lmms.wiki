@@ -32,7 +32,7 @@ dragNotes( me->x(), me->y(),
 
 **Pattern::addNote**
 
-* `m_notes` is a `NoteVector` in `Pattern.cpp`.
+* `m_notes` is a `NoteVector` in `Pattern.cpp`
 * [std::upperbound](https://en.cppreference.com/w/cpp/algorithm/upper_bound)
 
 ```
