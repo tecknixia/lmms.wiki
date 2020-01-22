@@ -32,13 +32,18 @@ dragNotes( me->x(), me->y(),
 
 **Pattern::addNote**
 
-* `m_notes` is a `NoteVector` in `Pattern.cpp`
-* [std::upperbound](https://en.cppreference.com/w/cpp/algorithm/upper_bound)
+* note is created in `mousePressEvent` and passed to `addNote`
+* note address is read and a pointer is created
+* pointer for note is added to `m_notes`
 
 ```
 instrumentTrack()->lock();
 m_notes.insert(std::upper_bound(m_notes.begin(), m_notes.end(), new_note, Note::lessThan), new_note);
 instrumentTrack()->unlock();
 ```
+
+* `m_notes` is a `NoteVector` in `Pattern.cpp`
+* [std::upperbound](https://en.cppreference.com/w/cpp/algorithm/upper_bound)
+* pointer for note is then returned to `created_new_note`
 
 Back to [Home](https://github.com/tecknixia/lmms/wiki)
