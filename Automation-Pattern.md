@@ -1,6 +1,6 @@
 # Core - Automation Pattern
 
-It seems that the function `valueAt` is used by many automation features that use `MidiTime`.  Perhaps it would be a good idea to use this function to translate from `PointVector` to `MidiTime` when other features want to find the value (level).
+It seems that the function `valueAt` is used by many automation features that use `MidiTime`.  Perhaps it would be a good idea to use this function to translate from `PointVector` to `MidiTime` when other features want to find the `value`/`level`.
 
 - m_pattern->addJournalCheckPoint()
 - m_pattern->addObject()
