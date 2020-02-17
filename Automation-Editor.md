@@ -1,6 +1,8 @@
 # GUI - Editors - Automation Editor
 
-* Use [PointVector](https://github.com/tecknixia/lmms/wiki/AutomationPoint) to get points from [Time Map](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Time-Map)
+**Goals**
+
+* Formulate conversion between [PointVector](https://github.com/tecknixia/lmms/wiki/AutomationPoint) and [Time Map](https://github.com/tecknixia/lmms/wiki/Automation-Editor,-Time-Map)
 * Use [AutomationPoint](https://github.com/tecknixia/lmms/wiki/AutomationPoint) to determine whether each point is selected or not
 * Need to decide whether to keep the MOVE tool, or to use like Piano Roll
 * Need to decide whether selections should be movable in SELECT mode
