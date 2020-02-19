@@ -118,19 +118,11 @@ point->setOldLevel(point->level());
 
 **if new point was not created**
 
-
-
-
-
-
-
-
-
 **Automation Pattern - Add Point**
 
 * Pass new automation point in as a reference
 * Insert into `m_points` PointVector for displaying points in Automation Editor
-* Sort new point into vector. Why is [std::upper_bound](https://en.cppreference.com/w/cpp/algorithm/upper_bound) necessary.
+* Sort new point into vector. Why is [std::upper_bound](https://en.cppreference.com/w/cpp/algorithm/upper_bound) necessary?
 
 ```
 m_points.insert(
