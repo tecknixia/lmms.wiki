@@ -128,6 +128,11 @@ point->setOldLevel(point->level());
 
 **Automation Pattern - Add Point**
 
+```
+m_points.insert(std::upper_bound(m_points.begin(), m_points.end(), &_new_point, AutomationPoint::lessThan), &_new_point);
+```
+
+
 **Mouse Move Event**
 
 **Paint Event**
