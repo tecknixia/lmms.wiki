@@ -33,9 +33,11 @@ The loop will check to see if the cursor is in the same position as a preexistin
 * create a null pointer called created_new_point.
 * Check if at end of vector because no points were clicked on.
 
-If so, set `is_new_point` to `true`.  Then `m_pattern->addJournalCheckPoint()` (which adds a record to the project history, for undo/redo.)
+**If at end of vector**
 
-Create a new Automation Point object.
+* Set `is_new_point` to `true`.
+* Then `m_pattern->addJournalCheckPoint()` (which adds a record to the project history, for undo/redo.)
+* Create a new Automation Point object.
 
 ```
 AutomationPoint newPoint(pos_ticks, level);
@@ -52,7 +54,7 @@ Set `created_new_point` pointer to result of `addPoint`, which should return a p
 created_new_point = m_pattern->addPoint(newPoint);
 ```
 
-Reset `it` so that it can be used for ops (move, resize) after this code-block
+* Reset `it` so that it can be used for ops (move, resize) after this code-block.  Is this correct?
 
 ```
 it = points.begin();
@@ -62,19 +64,21 @@ while(it != points.end() && *it != created_new_point)
 }
 ```
 
-Set new pointer `current_point` to the... uh, iterator number?  I don't understand this.
+**Continue from creating new point**
+
+* Set new pointer `current_point` to the point at the iterator's position.
 
 ```
 AutomationPoint * current_point = *it;
 ```
 
-Assign `current_point` to `m_currentPoint`
+* Assign `current_point` to `m_currentPoint`
 
 ```
 m_currentPoint = current_point;
 ```
 
-Record mouse click position
+* Record mouse click position
 
 ```
 m_mouseDownTick = m_currentPosition;
@@ -87,18 +91,32 @@ Create new boolean `first` and set to `true`
 bool first = true;
 ```
 
-Loop through point vector, and I still don't get this...
-
-```
-AutomationPoint *point = *it;
-```
-
-Remember note starting positions.  **ERROR:** binding ‘const MidiTime’ to reference of type ‘MidiTime&’ discards qualifiers...?
+* Remember note starting positions.
 
 ```
 point->setOldTick(point->tick());
 point->setOldLevel(point->level());
 ```
+
+* Loop through point vector
+
+**if point is selected**
+
+* figure out the bounding box of all the selected notes
+
+**if current point is not selected**
+
+* clear selection
+* set current point to selected
+* moveBoundry? - what does this do?
+
+**if new point was not created**
+
+
+
+
+
+
 
 
 
