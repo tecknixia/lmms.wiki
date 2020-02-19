@@ -14,14 +14,26 @@ Declare an iterator for the point vector.
 PointVector::ConstIterator it = points.begin()+points.size()-1;
 ```
 
-* QUESTION... what does `points.begin()+points.size()-1` do?  Beginning point plus number of points minus one.  Does this set the number (or range) of iterations?
+* QUESTION... what does `points.begin()+points.size()-1` do?  
+* ANSWER...  it sets the iterator as the one before the end of the vector.
 
-Set pointer to last point as `*lastPoint`.  Loop through point vector.  Declare iterator as `*point`.  If mouse tick position is greater than or equal to the point's position AND `point+1` is the last point or the position is less than or equal to `point+1`'s position AND `pos_ticks <= point->tick() + MidiTime::ticksPerBar() * 12 / m_ppb`
-AND mouse `level` is equal to the point's level or the mouse's right button is pressed, then break the loop and continue, otherwise keep looping.
+Kinda weird though... `0 + number of points - 1`.  Beginning point plus number of points minus one.  Maybe it makes sure that no existing points will be overwritten.
+
+* Set pointer to last point as `*lastPoint`
+* Loop through point vector.
+* Declare iterator as `*point`
+
+If mouse tick position is greater than or equal to the point's position AND `point+1` is the last point or the position is less than or equal to `point+1`'s position AND `pos_ticks <= point->tick() + MidiTime::ticksPerBar() * 12 / m_ppb` AND mouse `level` is equal to the point's level or the mouse's right button is pressed, then break the loop and continue, otherwise keep looping.
 
 * QUESTION... well, I have lots of questions...
 
-If left mouse button is pressed, within DRAW mode, declare boolean `is_new_point` and set to `false`, create a null pointer called created_new_point.  Check if at end of vector because no points were clicked on.  If so, set `is_new_point` to `true`.  Then `m_pattern->addJournalCheckPoint()` (which adds a record to the project history, for undo/redo.)
+The loop will check to see if the cursor is in the same position as a preexisting point.  If so, "`it`" will refer to that point.
+
+* If left mouse button is pressed, within DRAW mode, declare boolean `is_new_point` and set to `false`
+* create a null pointer called created_new_point.
+* Check if at end of vector because no points were clicked on.
+
+If so, set `is_new_point` to `true`.  Then `m_pattern->addJournalCheckPoint()` (which adds a record to the project history, for undo/redo.)
 
 Create a new Automation Point object.
 
