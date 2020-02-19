@@ -48,10 +48,16 @@ Select new point by setting new object's `selected` property to `true`.
 ```
 newPoint.setSelected(true);
 ```
-Set `created_new_point` pointer to result of `addPoint`, which should return a pointer.
+
+* Create new point and send to `addPoint`.
 
 ```
-created_new_point = m_pattern->addPoint(newPoint);
+AutomationPoint newPoint;
+newPoint.setTick(pos_ticks);
+newPoint.setLevel(level);
+newPoint.setSelected(true);
+created_new_point = &newPoint;
+m_pattern->addPoint(newPoint);
 ```
 
 * Reset `it` so that it can be used for ops (move, resize) after this code-block.  Is this correct?
