@@ -128,6 +128,10 @@ point->setOldLevel(point->level());
 
 **Automation Pattern - Add Point**
 
+* Pass new automation point in as a reference
+* Insert into `m_points` PointVector for displaying points in Automation Editor
+* Sort new point into vector. Why is `std::upper_bound` necessary.
+
 ```
 m_points.insert(
     std::upper_bound(
