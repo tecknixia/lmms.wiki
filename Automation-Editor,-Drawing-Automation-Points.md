@@ -33,7 +33,7 @@ The loop will check to see if the cursor is in the same position as a preexistin
 * create a null pointer called created_new_point.
 * Check if at end of vector because no points were clicked on.
 
-**If at end of vector because there's no notes**
+**Start - If at end of vector because there's no notes**
 
 * Set `is_new_point` to `true`.
 * Then `m_pattern->addJournalCheckPoint()` (which adds a record to the project history, for undo/redo.)
@@ -70,7 +70,7 @@ while(it != points.end() && *it != created_new_point)
 }
 ```
 
-**END If at end of vector because there's no notes**
+**End - If at end of vector because there's no notes**
 
 * Set new pointer `current_point` to the point at the iterator's position.
 
