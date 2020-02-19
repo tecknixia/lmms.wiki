@@ -1,5 +1,9 @@
 # Core - Automation Pattern
 
+**m_points**
+
+A [QVector](https://doc.qt.io/qt-5/qvector.html) `PointVector`.  It holds pointers for the automation points displayed in the Automation Editor.
+
 **valueAt**
 
 It seems that the function `valueAt` is used by many automation features that use `MidiTime`.  Perhaps it would be a good idea to use this function to translate from `PointVector` to `MidiTime` when other features want to find the `value`/`level`.
