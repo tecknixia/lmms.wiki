@@ -70,7 +70,7 @@ while(it != points.end() && *it != created_new_point)
 }
 ```
 
-**Continue from creating new point**
+**END If at end of vector because there's no notes**
 
 * Set new pointer `current_point` to the point at the iterator's position.
 
