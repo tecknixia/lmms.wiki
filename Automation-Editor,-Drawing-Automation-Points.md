@@ -2,7 +2,9 @@
 
 **Goals**
 
+* Got `paintEvent` to produce an automation point in the editor, yay!
 * Fix `clearSelectedPoints()` it's causing the program to crash.
+* Inspect  `xCoordOfTick` and `yCoordOfLevel`, they may also be causing program to crash
 
 **Mouse Press Event**
 
