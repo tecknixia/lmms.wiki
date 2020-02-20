@@ -60,8 +60,7 @@ AutomationPoint newPoint;
 newPoint.setTick(pos_ticks);
 newPoint.setLevel(level);
 newPoint.setSelected(true);
-created_new_point = &newPoint;
-m_pattern->addPoint(newPoint);
+created_new_point = m_pattern->addPoint(newPoint);
 ```
 
 * Reset `it` so that it can be used for ops (move, resize) after this code-block.  Is this correct?
