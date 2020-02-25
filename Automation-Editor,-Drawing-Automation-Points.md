@@ -8,25 +8,44 @@
 
 **Mouse Press Event**
 
-If mouse event Y is greater than TOP_MARGIN then continue.  If not, don't.  Get level of y mouse event `getLevel()`.  If x mouse event is greater than or equal to VALUES_WIDTH, then continue.  If not, then don't.  Use x to determine ticks position.  Get current pattern from `AutomationPattern` and place into a `PointVector`.
+Make sure click was in Automation Editor edit area.
+
+* If mouse event Y is greater than TOP_MARGIN then continue.
+* If not, don't.
+* Get level of y mouse event `getLevel()`.
+* If x mouse event is greater than or equal to VALUES_WIDTH, then continue.
+* If not, then don't.
+* Use x to determine ticks position.
+
+Get `PointVector m_points` from `AutomationPattern`.
 
 ```
 const PointVector & points = m_pattern->getPoints();
 ```
 
-Declare an iterator for the point vector.
+Declare iterator variables for the first point and end of the vector.
 
 ```
-PointVector::ConstIterator it = points.begin()+points.size()-1;
+PointVector::ConstIterator it = points.begin();
+PointVector::ConstIterator end = points.end();
 ```
 
-* QUESTION... what does `points.begin()+points.size()-1` do?  
-* ANSWER...  it sets the iterator as the one before the end of the vector.
+Loop through point vector and to find out if mouse cursor is over an existing point.
 
-Kinda weird though... `0 + number of points - 1`.  Beginning point plus number of points minus one.  Maybe it makes sure that no existing points will be overwritten.
+```
+while(it < end)
+{
+	if (pos_ticks >= (*it)->tick()
+		&& (it+1 == end || pos_ticks <= (*(it+1))->tick())
+		&& (pos_ticks <= (*it)->tick() + MidiTime::ticksPerBar() * 12 / m_ppb)
+		&& (level == (*it)->level() || mouseEvent->button() == Qt::RightButton))
+	{
+		break;
+	}
+	it++;
+}
+```
 
-* Set pointer to last point as `*lastPoint`
-* Loop through point vector.
 * Declare iterator as `*point`
 
 If mouse tick position is greater than or equal to the point's position AND `point+1` is the last point or the position is less than or equal to `point+1`'s position AND `pos_ticks <= point->tick() + MidiTime::ticksPerBar() * 12 / m_ppb` AND mouse `level` is equal to the point's level or the mouse's right button is pressed, then break the loop and continue, otherwise keep looping.
