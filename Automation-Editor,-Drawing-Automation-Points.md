@@ -46,26 +46,43 @@ while(it < end)
 }
 ```
 
-* Declare iterator as `*point`
-
-If mouse tick position is greater than or equal to the point's position AND `point+1` is the last point or the position is less than or equal to `point+1`'s position AND `pos_ticks <= point->tick() + MidiTime::ticksPerBar() * 12 / m_ppb` AND mouse `level` is equal to the point's level or the mouse's right button is pressed, then break the loop and continue, otherwise keep looping.
-
-* QUESTION... well, I have lots of questions...
-
-The loop will check to see if the cursor is in the same position as a preexisting point.  If so, "`it`" will refer to that point.
-
-* If left mouse button is pressed, within DRAW mode, declare boolean `is_new_point` and set to `false`
-* create a null pointer called created_new_point.
-* Check if at end of vector because no points were clicked on.
-
-**Start - If at end of vector because there's no notes**
-
-* Set `is_new_point` to `true`.
-* Then `m_pattern->addJournalCheckPoint()` (which adds a record to the project history, for undo/redo.)
-* Create a new Automation Point object.
+**If Left Mouse Button Pressed In Edit Mode**
 
 ```
-AutomationPoint newPoint(pos_ticks, level);
+if (mouseEvent->button() == Qt::LeftButton && m_editMode == DRAW )
+```
+
+Add a journal checkpoint, which adds a record to the project history, for undo/redo.
+
+```
+m_pattern->addJournalCheckPoint();
+```
+
+// declare boolean `is_new_point` and set to `false`
+// if shift is held, draw a line
+// record position of click
+
+Declare a null pointer for a newly created Automation Point.
+
+```
+AutomationPoint * created_new_point = nullptr;
+```
+
+Check if at end of vector because no points were clicked on.  If so, set `is_new_point` to `true`, and deselect any selections and create a new point.  .
+
+```
+if (it == points.end())
+{				{
+	// is_new_point = true;
+	// clear selection
+	//clearSelectedPoints();
+
+	AutomationPoint newPoint;
+	newPoint.setTick(pos_ticks);
+	newPoint.setLevel(level);
+	newPoint.setSelected(true);
+	created_new_point = m_pattern->addPoint(newPoint);
+}
 ```
 
 Select new point by setting new object's `selected` property to `true`.
@@ -75,24 +92,6 @@ newPoint.setSelected(true);
 ```
 
 * Create new point and send to `addPoint`.
-
-```
-AutomationPoint newPoint;
-newPoint.setTick(pos_ticks);
-newPoint.setLevel(level);
-newPoint.setSelected(true);
-created_new_point = m_pattern->addPoint(newPoint);
-```
-
-* Reset `it` so that it can be used for ops (move, resize) after this code-block.  Is this correct?
-
-```
-it = points.begin();
-while(it != points.end() && *it != created_new_point)
-{
-	++it;
-}
-```
 
 **End - If at end of vector because there's no notes**
 
@@ -134,15 +133,26 @@ point->setOldLevel(point->level());
 
 * figure out the bounding box of all the selected notes
 
-**if current point is not selected**
+**if clicked on a point - new point was not created**
 
-* clear selection
-* set current point to selected
-* moveBoundry? - what does this do?
+```
+if( !created_new_point )
+{
+	m_pattern->addJournalCheckPoint();
+}
+```
 
-**if new point was not created**
+```
+m_action = MOVE_SELECTION;
+```
 
-**Automation Pattern - Add Point**
+```
+QCursor c( Qt::SizeAllCursor );
+QApplication::setOverrideCursor( c );
+```
+```
+Engine::getSong()->setModified();
+```
 
 * Pass new automation point in as a reference
 * Insert into `m_points` PointVector for displaying points in Automation Editor
