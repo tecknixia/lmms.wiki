@@ -6,13 +6,13 @@ A [QVector](https://doc.qt.io/qt-5/qvector.html) `PointVector`.  It holds pointe
 
 **Progression Modes**
 
-* Discrete Progression
-* Linear Progression
-* Cubic Hermite Progression
-* setProgressionType()
-* m_progressionType
-* paintEvent()
-* values
+- Discrete Progression
+- Linear Progression
+- Cubic Hermite Progression
+- setProgressionType()
+- m_progressionType
+- paintEvent()
+- values
     - a pointer array that holds levels of the points from valuesAfter to draw lines to
     - used in paintEvent for loop to find y coordinates and draw the lines
 * nextValue
