@@ -135,6 +135,12 @@ QPoint mousePosition = mapFromGlobal( QCursor::pos() );
 
 **Invert**
 
+**Discrete Progression**
+
+**Linear Progression**
+
+**Cubic Hermite Progression**
+
 **Cut Button**
 
 **Copy Button**
