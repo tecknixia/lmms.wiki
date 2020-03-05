@@ -8,6 +8,7 @@
 * Need to decide whether selections should be movable in SELECT mode
 * [Improvements for the selection tool #4602](https://github.com/LMMS/lmms/issues/4602)
 * [Select, copy, and paste in automation track #5157](https://github.com/LMMS/lmms/issues/5157)
+* [#5008 Playhead: Show header line in the editors](https://github.com/LMMS/lmms/issues/5008)
 
 ----
 
